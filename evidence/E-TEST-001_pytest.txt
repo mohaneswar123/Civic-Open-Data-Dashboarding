@@ -1,0 +1,66 @@
+============================= test session starts =============================
+platform win32 -- Python 3.13.14, pytest-9.1.1, pluggy-1.6.0 -- D:\4-year\capstone\web\civic_data\.venv\Scripts\python.exe
+rootdir: D:\4-year\capstone\web\civic_data
+plugins: anyio-4.15.1
+collecting ... collected 52 items
+
+tests/test_api.py::test_public_endpoints_open[/api/public/overview] PASSED [  1%]
+tests/test_api.py::test_public_endpoints_open[/api/public/crop] PASSED   [  3%]
+tests/test_api.py::test_public_endpoints_open[/api/public/rainfall] PASSED [  5%]
+tests/test_api.py::test_public_endpoints_open[/api/public/suicides] PASSED [  7%]
+tests/test_api.py::test_public_endpoints_open[/api/public/diabetes] PASSED [  9%]
+tests/test_api.py::test_public_endpoints_open[/api/public/weather] PASSED [ 11%]
+tests/test_api.py::test_public_endpoints_open[/api/models] PASSED        [ 13%]
+tests/test_api.py::test_public_endpoints_open[/api/predict/options] PASSED [ 15%]
+tests/test_api.py::test_public_endpoints_open[/api/health] PASSED        [ 17%]
+tests/test_api.py::test_anonymous_denied[/api/policy/crop/disparity] PASSED [ 19%]
+tests/test_api.py::test_anonymous_denied[/api/models/crop_yield] PASSED  [ 21%]
+tests/test_api.py::test_anonymous_denied[/api/admin/datasets] PASSED     [ 23%]
+tests/test_api.py::test_anonymous_denied[/api/admin/code] PASSED         [ 25%]
+tests/test_api.py::test_policy_cannot_reach_admin PASSED                 [ 26%]
+tests/test_api.py::test_admin_inherits_policy PASSED                     [ 28%]
+tests/test_api.py::test_bad_credentials_and_tokens PASSED                [ 30%]
+tests/test_api.py::test_code_viewer_blocks_traversal[backend/../users.json] PASSED [ 32%]
+tests/test_api.py::test_code_viewer_blocks_traversal[pipeline/../../backend/users.json] PASSED [ 34%]
+tests/test_api.py::test_code_viewer_blocks_traversal[pipeline/../../.gitignore] PASSED [ 36%]
+tests/test_api.py::test_code_viewer_blocks_traversal[ml/../pipeline/config.py/../../backend/users.json] PASSED [ 38%]
+tests/test_api.py::test_code_viewer_blocks_traversal[nope/x.py] PASSED   [ 40%]
+tests/test_api.py::test_detail_only_for_policy PASSED                    [ 42%]
+tests/test_api.py::test_crop_validation[body0-422] PASSED                [ 44%]
+tests/test_api.py::test_crop_validation[body1-422] PASSED                [ 46%]
+tests/test_api.py::test_crop_validation[body2-422] PASSED                [ 48%]
+tests/test_api.py::test_forecast_horizon_enforced PASSED                 [ 50%]
+tests/test_api.py::test_suicide_future_band_widens PASSED                [ 51%]
+tests/test_api.py::test_weather_mode_depends_on_lead_time[2024-07-10-ml_forecast] PASSED [ 53%]
+tests/test_api.py::test_weather_mode_depends_on_lead_time[2025-01-03-ml_forecast] PASSED [ 55%]
+tests/test_api.py::test_weather_mode_depends_on_lead_time[2026-10-13-climate_outlook] PASSED [ 57%]
+tests/test_api.py::test_diabetes_ranges_enforced PASSED                  [ 59%]
+tests/test_api.py::test_published_crop_totals_match_independent_oracle PASSED [ 61%]
+tests/test_api.py::test_insights_are_open_to_every_role[/api/insights/brief] PASSED [ 63%]
+tests/test_api.py::test_insights_are_open_to_every_role[/api/insights/eda/crop] PASSED [ 65%]
+tests/test_api.py::test_insights_are_open_to_every_role[/api/insights/classifiers] PASSED [ 67%]
+tests/test_api.py::test_insights_are_open_to_every_role[/api/insights/classifiers/diabetes] PASSED [ 69%]
+tests/test_api.py::test_insights_are_open_to_every_role[/api/insights/classifiers/suicides/options] PASSED [ 71%]
+tests/test_api.py::test_admin_tools_stay_admin_only PASSED               [ 73%]
+tests/test_api.py::test_every_task_has_a_selected_model_with_reasons PASSED [ 75%]
+tests/test_api.py::test_class_prediction_returns_label_only[crop_yield-inputs0] PASSED [ 76%]
+tests/test_api.py::test_class_prediction_returns_label_only[diabetes-inputs1] PASSED [ 78%]
+tests/test_api.py::test_class_prediction_returns_label_only[weather_temp-inputs2] PASSED [ 80%]
+tests/test_api.py::test_class_prediction_returns_label_only[weather_rain-inputs3] PASSED [ 82%]
+tests/test_api.py::test_class_prediction_returns_label_only[suicides-inputs4] PASSED [ 84%]
+tests/test_pipeline.py::test_every_row_accounted_for PASSED              [ 86%]
+tests/test_pipeline.py::test_messy_rows_quarantined_with_reason PASSED   [ 88%]
+tests/test_pipeline.py::test_rainfall_totals_repaired_from_months PASSED [ 90%]
+tests/test_pipeline.py::test_replay_is_idempotent PASSED                 [ 92%]
+tests/test_pipeline.py::test_schema_break_degrades_safely_and_recovers PASSED [ 94%]
+tests/test_pipeline.py::test_defective_partition_is_visible PASSED       [ 96%]
+tests/test_pipeline.py::test_suicide_headline_has_no_double_counting PASSED [ 98%]
+tests/test_pipeline.py::test_missing_file_is_reported_not_crash PASSED   [100%]
+
+============================== warnings summary ===============================
+.venv\Lib\site-packages\fastapi\testclient.py:1
+  D:\4-year\capstone\web\civic_data\.venv\Lib\site-packages\fastapi\testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+    from starlette.testclient import TestClient as TestClient  # noqa
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+======================= 52 passed, 1 warning in 35.42s ========================

@@ -1,0 +1,490 @@
+{
+ "crop": "Rice",
+ "states": [
+  {
+   "state": "Chandigarh",
+   "median_yield": 5.0,
+   "years": 13,
+   "trend_per_year": 0.12582417582417585,
+   "trend_p": 0.01682970200464818,
+   "trend_significant": true,
+   "avg_area_ha": 65.38461538461539
+  },
+  {
+   "state": "Punjab",
+   "median_yield": 3.7844635046588277,
+   "years": 18,
+   "trend_per_year": 0.03916767591499082,
+   "trend_p": 3.3020713691981245e-05,
+   "trend_significant": true,
+   "avg_area_ha": 2672166.6666666665
+  },
+  {
+   "state": "Andhra Pradesh",
+   "median_yield": 3.093575917589606,
+   "years": 18,
+   "trend_per_year": 0.032892879006773575,
+   "trend_p": 0.0025679175684685442,
+   "trend_significant": true,
+   "avg_area_ha": 2586017.277777778
+  },
+  {
+   "state": "Tamil Nadu",
+   "median_yield": 3.049588948500892,
+   "years": 17,
+   "trend_per_year": 0.01909999147906963,
+   "trend_p": 0.4626294801394686,
+   "trend_significant": false,
+   "avg_area_ha": 1903015.8235294118
+  },
+  {
+   "state": "Andaman and Nicobar Islands",
+   "median_yield": 2.885820642605145,
+   "years": 8,
+   "trend_per_year": -0.00747436899777003,
+   "trend_p": 0.5664641627935205,
+   "trend_significant": false,
+   "avg_area_ha": 9714.36625
+  },
+  {
+   "state": "Telangana",
+   "median_yield": 2.8581047637788135,
+   "years": 17,
+   "trend_per_year": 0.053111314203734446,
+   "trend_p": 0.0002567558301692465,
+   "trend_significant": true,
+   "avg_area_ha": 1402488.8823529412
+  },
+  {
+   "state": "Haryana",
+   "median_yield": 2.793299251935653,
+   "years": 16,
+   "trend_per_year": 0.043393470479016386,
+   "trend_p": 0.0047440324256672745,
+   "trend_significant": true,
+   "avg_area_ha": 1085722.0
+  },
+  {
+   "state": "Goa",
+   "median_yield": 2.631228228068997,
+   "years": 12,
+   "trend_per_year": 0.001103430568366352,
+   "trend_p": 0.9481631857650707,
+   "trend_significant": false,
+   "avg_area_ha": 46023.333333333336
+  },
+  {
+   "state": "Karnataka",
+   "median_yield": 2.6213327589105417,
+   "years": 18,
+   "trend_per_year": 0.0345392816147273,
+   "trend_p": 0.0008761525377259318,
+   "trend_significant": true,
+   "avg_area_ha": 1381467.7222222222
+  },
+  {
+   "state": "Puducherry",
+   "median_yield": 2.5406611969111967,
+   "years": 17,
+   "trend_per_year": 0.038647339693681226,
+   "trend_p": 0.0006300329068101304,
+   "trend_significant": true,
+   "avg_area_ha": 22658.647058823528
+  },
+  {
+   "state": "West Bengal",
+   "median_yield": 2.540245627611771,
+   "years": 18,
+   "trend_per_year": 0.03351853220139513,
+   "trend_p": 3.7236443417446067e-09,
+   "trend_significant": true,
+   "avg_area_ha": 5666303.0
+  },
+  {
+   "state": "Tripura",
+   "median_yield": 2.5033972399666853,
+   "years": 17,
+   "trend_per_year": 0.04778124630085936,
+   "trend_p": 4.36263070150206e-10,
+   "trend_significant": true,
+   "avg_area_ha": 252263.9411764706
+  },
+  {
+   "state": "Manipur",
+   "median_yield": 2.35332889883292,
+   "years": 11,
+   "trend_per_year": 0.012326007204255288,
+   "trend_p": 0.14860795124489212,
+   "trend_significant": false,
+   "avg_area_ha": 148053.18181818182
+  },
+  {
+   "state": "Kerala",
+   "median_yield": 2.3084328508155045,
+   "years": 17,
+   "trend_per_year": 0.046389951878736325,
+   "trend_p": 2.9952058508236583e-07,
+   "trend_significant": true,
+   "avg_area_ha": 265466.0729411765
+  },
+  {
+   "state": "Uttar Pradesh",
+   "median_yield": 2.1186747634766014,
+   "years": 18,
+   "trend_per_year": 0.020328811438934117,
+   "trend_p": 0.01327440228120602,
+   "trend_significant": true,
+   "avg_area_ha": 5743044.555555556
+  },
+  {
+   "state": "Uttarakhand",
+   "median_yield": 2.0364154517055137,
+   "years": 15,
+   "trend_per_year": 0.0212442669574504,
+   "trend_p": 0.002777145272464877,
+   "trend_significant": true,
+   "avg_area_ha": 295813.86666666664
+  },
+  {
+   "state": "Dadra and Nagar Haveli",
+   "median_yield": 1.929537037037037,
+   "years": 17,
+   "trend_per_year": -0.023212783013667734,
+   "trend_p": 0.21264642679858634,
+   "trend_significant": false,
+   "avg_area_ha": 13587.176470588236
+  },
+  {
+   "state": "Meghalaya",
+   "median_yield": 1.8843313910306372,
+   "years": 18,
+   "trend_per_year": 0.04972337062493712,
+   "trend_p": 6.343302116553258e-08,
+   "trend_significant": true,
+   "avg_area_ha": 104772.61111111111
+  },
+  {
+   "state": "Jammu and Kashmir",
+   "median_yield": 1.7843301622784178,
+   "years": 9,
+   "trend_per_year": -0.013987216633666977,
+   "trend_p": 0.5668956955017935,
+   "trend_significant": false,
+   "avg_area_ha": 254165.44444444444
+  },
+  {
+   "state": "Mizoram",
+   "median_yield": 1.7781465612616418,
+   "years": 13,
+   "trend_per_year": -0.06827380670524637,
+   "trend_p": 0.06877182344171112,
+   "trend_significant": false,
+   "avg_area_ha": 54049.692307692305
+  },
+  {
+   "state": "Gujarat",
+   "median_yield": 1.752294630998353,
+   "years": 16,
+   "trend_per_year": 0.04955611783917478,
+   "trend_p": 0.000518110668301851,
+   "trend_significant": true,
+   "avg_area_ha": 674962.5
+  },
+  {
+   "state": "Maharashtra",
+   "median_yield": 1.7337083887817302,
+   "years": 18,
+   "trend_per_year": 0.021679915056853568,
+   "trend_p": 0.03146992784682511,
+   "trend_significant": true,
+   "avg_area_ha": 1422942.5
+  },
+  {
+   "state": "Sikkim",
+   "median_yield": 1.7187973640856673,
+   "years": 18,
+   "trend_per_year": 0.021445987659403414,
+   "trend_p": 0.15826814992579727,
+   "trend_significant": false,
+   "avg_area_ha": 12534.277777777777
+  },
+  {
+   "state": "Nagaland",
+   "median_yield": 1.6467704552296607,
+   "years": 18,
+   "trend_per_year": 0.054011459325511484,
+   "trend_p": 1.1636423729876452e-06,
+   "trend_significant": true,
+   "avg_area_ha": 163668.88888888888
+  },
+  {
+   "state": "Odisha",
+   "median_yield": 1.5200330092502203,
+   "years": 18,
+   "trend_per_year": 0.04030274933348206,
+   "trend_p": 0.003426897941927044,
+   "trend_significant": true,
+   "avg_area_ha": 4445224.611111111
+  },
+  {
+   "state": "Assam",
+   "median_yield": 1.5152939514253827,
+   "years": 18,
+   "trend_per_year": 0.05103199737767257,
+   "trend_p": 3.260614023500427e-06,
+   "trend_significant": true,
+   "avg_area_ha": 2481708.0
+  },
+  {
+   "state": "Himachal Pradesh",
+   "median_yield": 1.5112245530228852,
+   "years": 12,
+   "trend_per_year": 0.011999561303446836,
+   "trend_p": 0.4117913031919587,
+   "trend_significant": false,
+   "avg_area_ha": 80040.66666666667
+  },
+  {
+   "state": "Bihar",
+   "median_yield": 1.489311955412839,
+   "years": 18,
+   "trend_per_year": 0.05065187739200256,
+   "trend_p": 0.017931068746963673,
+   "trend_significant": true,
+   "avg_area_ha": 3176597.8333333335
+  },
+  {
+   "state": "Rajasthan",
+   "median_yield": 1.4540412409978178,
+   "years": 14,
+   "trend_per_year": 0.059042958118702624,
+   "trend_p": 0.002649518704627192,
+   "trend_significant": true,
+   "avg_area_ha": 130391.71428571429
+  },
+  {
+   "state": "Chhattisgarh",
+   "median_yield": 1.4235751756209913,
+   "years": 15,
+   "trend_per_year": 0.07095303753674538,
+   "trend_p": 0.0003004990273226348,
+   "trend_significant": true,
+   "avg_area_ha": 3883976.3333333335
+  },
+  {
+   "state": "Arunachal Pradesh",
+   "median_yield": 1.2098719245460485,
+   "years": 18,
+   "trend_per_year": 0.021985562910964204,
+   "trend_p": 9.564842744654012e-07,
+   "trend_significant": true,
+   "avg_area_ha": 122299.33333333333
+  },
+  {
+   "state": "Jharkhand",
+   "median_yield": 0.9792118480718572,
+   "years": 6,
+   "trend_per_year": 0.04495000055823131,
+   "trend_p": 0.5012588064430291,
+   "trend_significant": false,
+   "avg_area_ha": 1280382.5866666667
+  },
+  {
+   "state": "Madhya Pradesh",
+   "median_yield": 0.937566159152321,
+   "years": 16,
+   "trend_per_year": 0.05570706983309696,
+   "trend_p": 0.0009406267657760255,
+   "trend_significant": true,
+   "avg_area_ha": 1722506.875
+  }
+ ],
+ "gini_by_year": [
+  {
+   "year": 1998,
+   "gini": 0.201333796905566,
+   "states": 27
+  },
+  {
+   "year": 1999,
+   "gini": 0.17948639074013611,
+   "states": 28
+  },
+  {
+   "year": 2000,
+   "gini": 0.2422763876403579,
+   "states": 31
+  },
+  {
+   "year": 2001,
+   "gini": 0.20104398363328277,
+   "states": 31
+  },
+  {
+   "year": 2002,
+   "gini": 0.25253240432006163,
+   "states": 32
+  },
+  {
+   "year": 2003,
+   "gini": 0.19491531382893285,
+   "states": 32
+  },
+  {
+   "year": 2004,
+   "gini": 0.22300926463036136,
+   "states": 33
+  },
+  {
+   "year": 2005,
+   "gini": 0.2099131850888108,
+   "states": 33
+  },
+  {
+   "year": 2006,
+   "gini": 0.22522334566491792,
+   "states": 32
+  },
+  {
+   "year": 2007,
+   "gini": 0.22503130362804855,
+   "states": 32
+  },
+  {
+   "year": 2008,
+   "gini": 0.20884516597232494,
+   "states": 29
+  },
+  {
+   "year": 2009,
+   "gini": 0.23285616419785374,
+   "states": 28
+  },
+  {
+   "year": 2010,
+   "gini": 0.1880238130964876,
+   "states": 29
+  },
+  {
+   "year": 2011,
+   "gini": 0.16234681476323004,
+   "states": 25
+  },
+  {
+   "year": 2012,
+   "gini": 0.13324394116143762,
+   "states": 24
+  },
+  {
+   "year": 2013,
+   "gini": 0.15520422134635473,
+   "states": 23
+  },
+  {
+   "year": 2014,
+   "gini": 0.14543914117378318,
+   "states": 22
+  }
+ ],
+ "national_yield": [
+  {
+   "year": 1998,
+   "yield_t_ha": 2.034282528232078,
+   "states": 27
+  },
+  {
+   "year": 1999,
+   "yield_t_ha": 2.1146780694708096,
+   "states": 28
+  },
+  {
+   "year": 2000,
+   "yield_t_ha": 1.9333466708004126,
+   "states": 31
+  },
+  {
+   "year": 2001,
+   "yield_t_ha": 2.1075452113547595,
+   "states": 31
+  },
+  {
+   "year": 2002,
+   "yield_t_ha": 1.7524180556310447,
+   "states": 32
+  },
+  {
+   "year": 2003,
+   "yield_t_ha": 2.037070173427879,
+   "states": 32
+  },
+  {
+   "year": 2004,
+   "yield_t_ha": 1.9836949049826937,
+   "states": 33
+  },
+  {
+   "year": 2005,
+   "yield_t_ha": 2.059776521368035,
+   "states": 33
+  },
+  {
+   "year": 2006,
+   "yield_t_ha": 2.1233353166470996,
+   "states": 32
+  },
+  {
+   "year": 2007,
+   "yield_t_ha": 2.2045846132052476,
+   "states": 32
+  },
+  {
+   "year": 2008,
+   "yield_t_ha": 2.1867845556564762,
+   "states": 29
+  },
+  {
+   "year": 2009,
+   "yield_t_ha": 2.1598288814836675,
+   "states": 28
+  },
+  {
+   "year": 2010,
+   "yield_t_ha": 2.2788036584564493,
+   "states": 29
+  },
+  {
+   "year": 2011,
+   "yield_t_ha": 2.4305728563536135,
+   "states": 25
+  },
+  {
+   "year": 2012,
+   "yield_t_ha": 2.404243380222487,
+   "states": 24
+  },
+  {
+   "year": 2013,
+   "yield_t_ha": 2.540955132341741,
+   "states": 23
+  },
+  {
+   "year": 2014,
+   "yield_t_ha": 2.661280550417484,
+   "states": 22
+  }
+ ],
+ "excluded_years": [
+  1997,
+  2015
+ ],
+ "min_states": 20,
+ "gap_ratio": 5.332956987825409,
+ "notes": [
+  "Years with fewer than 20 reporting states are left out of the national and Gini series (excluded: 1997, 2015)",
+  "Gap ratio uses only states with at least 5 reporting years",
+  "Yield = total production / total area of reporting districts (tonnes per hectare)",
+  "Gini: 0 = all states equal, 1 = maximal inequality (computed across states per year)",
+  "Trend is an OLS slope; 'significant' means p < 0.05 - not proof of a cause",
+  "States with few reporting years have unreliable trends - check the 'years' column"
+ ]
+}

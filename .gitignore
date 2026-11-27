@@ -26,3 +26,7 @@ Thumbs.db
 desktop.ini
 .vscode/
 .idea/
+
+# --- Office temporary / lock files ---
+~$*
+~WRL*.tmp

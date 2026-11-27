@@ -1,0 +1,3335 @@
+{
+ "crop": "Wheat",
+ "state": "All",
+ "pooled": {
+  "rho": 0.18541899148320135,
+  "p_value": 0.00014005629477416005,
+  "ci95": [
+   0.08753525329212274,
+   0.2722032971757645
+  ],
+  "n": 417,
+  "strength": "weak",
+  "significant": true
+ },
+ "per_state": [
+  {
+   "state": "Gujarat",
+   "rho": 0.7352941176470589,
+   "p_value": 0.0011716155350991776,
+   "ci95": [
+    0.3406721480516662,
+    0.9034175334323922
+   ],
+   "n": 16,
+   "strength": "strong",
+   "significant": true
+  },
+  {
+   "state": "Madhya Pradesh",
+   "rho": 0.6879216498403132,
+   "p_value": 0.0022703255342403574,
+   "ci95": [
+    0.39328635288902025,
+    0.8552715966169716
+   ],
+   "n": 17,
+   "strength": "strong",
+   "significant": true
+  },
+  {
+   "state": "Uttar Pradesh",
+   "rho": 0.5211558307533539,
+   "p_value": 0.026565697103864788,
+   "ci95": [
+    0.07058510027260718,
+    0.7944580648746539
+   ],
+   "n": 18,
+   "strength": "strong",
+   "significant": true
+  },
+  {
+   "state": "Odisha",
+   "rho": 0.5175438596491229,
+   "p_value": 0.023237900846951275,
+   "ci95": [
+    0.05291996858713502,
+    0.8428902064804702
+   ],
+   "n": 19,
+   "strength": "strong",
+   "significant": true
+  },
+  {
+   "state": "Rajasthan",
+   "rho": 0.4681318681318682,
+   "p_value": 0.09137636506833101,
+   "ci95": [
+    -0.12396190676628432,
+    0.7720794882550336
+   ],
+   "n": 14,
+   "strength": "moderate",
+   "significant": false
+  },
+  {
+   "state": "Maharashtra",
+   "rho": 0.40763673890608876,
+   "p_value": 0.09312305169960107,
+   "ci95": [
+    -0.07424747337986216,
+    0.8029718456725756
+   ],
+   "n": 18,
+   "strength": "moderate",
+   "significant": false
+  },
+  {
+   "state": "Karnataka",
+   "rho": 0.38906088751289986,
+   "p_value": 0.11054194705770325,
+   "ci95": [
+    -0.13832427907892791,
+    0.7322346339587719
+   ],
+   "n": 18,
+   "strength": "moderate",
+   "significant": false
+  },
+  {
+   "state": "Chhattisgarh",
+   "rho": 0.28571428571428564,
+   "p_value": 0.30193635132254926,
+   "ci95": [
+    -0.2031546815974096,
+    0.7314084224598929
+   ],
+   "n": 15,
+   "strength": "weak",
+   "significant": false
+  },
+  {
+   "state": "Tripura",
+   "rho": 0.22549019607843138,
+   "p_value": 0.3841966507618189,
+   "ci95": [
+    -0.34211935748369354,
+    0.7024283935242839
+   ],
+   "n": 17,
+   "strength": "weak",
+   "significant": false
+  },
+  {
+   "state": "West Bengal",
+   "rho": 0.20949432404540763,
+   "p_value": 0.40410193596361965,
+   "ci95": [
+    -0.2861910436023714,
+    0.6402599088254428
+   ],
+   "n": 18,
+   "strength": "weak",
+   "significant": false
+  },
+  {
+   "state": "Bihar",
+   "rho": 0.2053663570691434,
+   "p_value": 0.41363537140209433,
+   "ci95": [
+    -0.22795459424645767,
+    0.660795948473433
+   ],
+   "n": 18,
+   "strength": "weak",
+   "significant": false
+  },
+  {
+   "state": "Uttarakhand",
+   "rho": 0.19999999999999998,
+   "p_value": 0.47481396452216845,
+   "ci95": [
+    -0.30543391188251,
+    0.6247657421289354
+   ],
+   "n": 15,
+   "strength": "weak",
+   "significant": false
+  },
+  {
+   "state": "Dadra and Nagar Haveli",
+   "rho": 0.19607843137254904,
+   "p_value": 0.4507049808818775,
+   "ci95": [
+    -0.4090971511534715,
+    0.6730986481526017
+   ],
+   "n": 17,
+   "strength": "weak",
+   "significant": false
+  },
+  {
+   "state": "Punjab",
+   "rho": 0.15995872033023736,
+   "p_value": 0.5260613631447345,
+   "ci95": [
+    -0.3246742231306496,
+    0.623879716981132
+   ],
+   "n": 18,
+   "strength": "weak",
+   "significant": false
+  },
+  {
+   "state": "Assam",
+   "rho": 0.15789473684210525,
+   "p_value": 0.5314832784708439,
+   "ci95": [
+    -0.42683515874969236,
+    0.6879684292136972
+   ],
+   "n": 18,
+   "strength": "weak",
+   "significant": false
+  },
+  {
+   "state": "Haryana",
+   "rho": 0.14411764705882352,
+   "p_value": 0.5943782881736934,
+   "ci95": [
+    -0.37455756333830104,
+    0.6061064381174762
+   ],
+   "n": 16,
+   "strength": "weak",
+   "significant": false
+  },
+  {
+   "state": "Andhra Pradesh",
+   "rho": 0.07843137254901962,
+   "p_value": 0.7647798831352098,
+   "ci95": [
+    -0.47874845105328373,
+    0.561867922387034
+   ],
+   "n": 17,
+   "strength": "negligible",
+   "significant": false
+  },
+  {
+   "state": "Arunachal Pradesh",
+   "rho": 0.013415892672858616,
+   "p_value": 0.9578637574487228,
+   "ci95": [
+    -0.534804592457421,
+    0.5459387705264269
+   ],
+   "n": 18,
+   "strength": "negligible",
+   "significant": false
+  },
+  {
+   "state": "Nagaland",
+   "rho": -0.01764705882352941,
+   "p_value": 0.9482801500547113,
+   "ci95": [
+    -0.5700028153153153,
+    0.5269345238095237
+   ],
+   "n": 16,
+   "strength": "negligible",
+   "significant": false
+  },
+  {
+   "state": "Sikkim",
+   "rho": -0.08152734778121776,
+   "p_value": 0.7477594697936525,
+   "ci95": [
+    -0.6244416144200627,
+    0.5269248982858664
+   ],
+   "n": 18,
+   "strength": "negligible",
+   "significant": false
+  },
+  {
+   "state": "Meghalaya",
+   "rho": -0.10294117647058824,
+   "p_value": 0.6942047830993175,
+   "ci95": [
+    -0.4904996612147334,
+    0.34798346568278576
+   ],
+   "n": 17,
+   "strength": "weak",
+   "significant": false
+  },
+  {
+   "state": "Telangana",
+   "rho": -0.13235294117647062,
+   "p_value": 0.6125925983674195,
+   "ci95": [
+    -0.7256463242642458,
+    0.5084307146468071
+   ],
+   "n": 17,
+   "strength": "weak",
+   "significant": false
+  },
+  {
+   "state": "Jammu and Kashmir",
+   "rho": -0.17575757575757575,
+   "p_value": 0.6271883447764846,
+   "ci95": [
+    -0.8845884850755589,
+    0.615157668418538
+   ],
+   "n": 10,
+   "strength": "weak",
+   "significant": false
+  },
+  {
+   "state": "Himachal Pradesh",
+   "rho": -0.21678321678321683,
+   "p_value": 0.49855598552418845,
+   "ci95": [
+    -0.7337272727272727,
+    0.46080243370451146
+   ],
+   "n": 12,
+   "strength": "weak",
+   "significant": false
+  },
+  {
+   "state": "Chandigarh",
+   "rho": -0.42857142857142855,
+   "p_value": 0.14397143468783608,
+   "ci95": [
+    -0.8436049052938319,
+    0.2469376790830944
+   ],
+   "n": 13,
+   "strength": "moderate",
+   "significant": false
+  },
+  {
+   "state": "Jharkhand",
+   "rho": null,
+   "p_value": null,
+   "ci95": null,
+   "n": 7,
+   "strength": "insufficient data"
+  },
+  {
+   "state": "Kerala",
+   "rho": null,
+   "p_value": null,
+   "ci95": null,
+   "n": 0,
+   "strength": "insufficient data"
+  },
+  {
+   "state": "Mizoram",
+   "rho": null,
+   "p_value": null,
+   "ci95": null,
+   "n": 0,
+   "strength": "insufficient data"
+  },
+  {
+   "state": "Tamil Nadu",
+   "rho": null,
+   "p_value": null,
+   "ci95": null,
+   "n": 0,
+   "strength": "insufficient data"
+  }
+ ],
+ "points": [
+  {
+   "state": "Andhra Pradesh",
+   "year": 1997,
+   "monsoon_departure_pct": -1.8,
+   "yield_anomaly_detrended": 14.6375,
+   "yield_t_ha": 0.5556
+  },
+  {
+   "state": "Andhra Pradesh",
+   "year": 2008,
+   "monsoon_departure_pct": -1.17,
+   "yield_anomaly_detrended": -13.8779,
+   "yield_t_ha": 0.6825
+  },
+  {
+   "state": "Andhra Pradesh",
+   "year": 2013,
+   "monsoon_departure_pct": -5.82,
+   "yield_anomaly_detrended": -30.5203,
+   "yield_t_ha": 0.7155
+  },
+  {
+   "state": "Bihar",
+   "year": 2004,
+   "monsoon_departure_pct": -3.34,
+   "yield_anomaly_detrended": -22.8912,
+   "yield_t_ha": 1.6094
+  },
+  {
+   "state": "Chandigarh",
+   "year": 2007,
+   "monsoon_departure_pct": -30.8,
+   "yield_anomaly_detrended": 3.0478,
+   "yield_t_ha": 4.6667
+  },
+  {
+   "state": "Chhattisgarh",
+   "year": 2011,
+   "monsoon_departure_pct": 5.34,
+   "yield_anomaly_detrended": 3.528,
+   "yield_t_ha": 1.289
+  },
+  {
+   "state": "Chhattisgarh",
+   "year": 2014,
+   "monsoon_departure_pct": -4.7,
+   "yield_anomaly_detrended": 12.9538,
+   "yield_t_ha": 1.4857
+  },
+  {
+   "state": "Chhattisgarh",
+   "year": 2002,
+   "monsoon_departure_pct": -30.01,
+   "yield_anomaly_detrended": 8.2386,
+   "yield_t_ha": 1.0506
+  },
+  {
+   "state": "Chhattisgarh",
+   "year": 2006,
+   "monsoon_departure_pct": 5.42,
+   "yield_anomaly_detrended": -7.7814,
+   "yield_t_ha": 1.0081
+  },
+  {
+   "state": "Dadra and Nagar Haveli",
+   "year": 1998,
+   "monsoon_departure_pct": 9.3,
+   "yield_anomaly_detrended": -7.8108,
+   "yield_t_ha": 1.7132
+  },
+  {
+   "state": "Gujarat",
+   "year": 2007,
+   "monsoon_departure_pct": 57.51,
+   "yield_anomaly_detrended": 12.2208,
+   "yield_t_ha": 3.0126
+  },
+  {
+   "state": "Haryana",
+   "year": 2004,
+   "monsoon_departure_pct": -23.39,
+   "yield_anomaly_detrended": -6.2033,
+   "yield_t_ha": 3.9034
+  },
+  {
+   "state": "Himachal Pradesh",
+   "year": 2002,
+   "monsoon_departure_pct": -31.33,
+   "yield_anomaly_detrended": 0.5648,
+   "yield_t_ha": 1.3787
+  },
+  {
+   "state": "Himachal Pradesh",
+   "year": 2006,
+   "monsoon_departure_pct": 3.32,
+   "yield_anomaly_detrended": 15.7328,
+   "yield_t_ha": 1.6467
+  },
+  {
+   "state": "Jammu and Kashmir",
+   "year": 2007,
+   "monsoon_departure_pct": -1.77,
+   "yield_anomaly_detrended": 23.0306,
+   "yield_t_ha": 1.8723
+  },
+  {
+   "state": "Jharkhand",
+   "year": 2002,
+   "monsoon_departure_pct": -13.63,
+   "yield_anomaly_detrended": 3.5193,
+   "yield_t_ha": 1.37
+  },
+  {
+   "state": "Jharkhand",
+   "year": 2006,
+   "monsoon_departure_pct": 22.63,
+   "yield_anomaly_detrended": 8.2921,
+   "yield_t_ha": 1.3174
+  },
+  {
+   "state": "Karnataka",
+   "year": 2005,
+   "monsoon_departure_pct": 11.05,
+   "yield_anomaly_detrended": 4.6961,
+   "yield_t_ha": 0.8962
+  },
+  {
+   "state": "Karnataka",
+   "year": 2010,
+   "monsoon_departure_pct": 6.31,
+   "yield_anomaly_detrended": 22.4257,
+   "yield_t_ha": 1.1785
+  },
+  {
+   "state": "Madhya Pradesh",
+   "year": 2009,
+   "monsoon_departure_pct": -23.04,
+   "yield_anomaly_detrended": -10.2243,
+   "yield_t_ha": 1.9882
+  },
+  {
+   "state": "Odisha",
+   "year": 2000,
+   "monsoon_departure_pct": -17.12,
+   "yield_anomaly_detrended": 8.8225,
+   "yield_t_ha": 1.4632
+  },
+  {
+   "state": "Odisha",
+   "year": 2003,
+   "monsoon_departure_pct": 9.24,
+   "yield_anomaly_detrended": 5.007,
+   "yield_t_ha": 1.4653
+  },
+  {
+   "state": "Punjab",
+   "year": 1999,
+   "monsoon_departure_pct": -38.46,
+   "yield_anomaly_detrended": 9.8413,
+   "yield_t_ha": 4.696
+  },
+  {
+   "state": "Sikkim",
+   "year": 2008,
+   "monsoon_departure_pct": -0.1,
+   "yield_anomaly_detrended": -24.3343,
+   "yield_t_ha": 0.8974
+  },
+  {
+   "state": "Sikkim",
+   "year": 2013,
+   "monsoon_departure_pct": -18.96,
+   "yield_anomaly_detrended": 0.3087,
+   "yield_t_ha": 1.0694
+  },
+  {
+   "state": "Telangana",
+   "year": 1998,
+   "monsoon_departure_pct": 13.44,
+   "yield_anomaly_detrended": -8.8791,
+   "yield_t_ha": 0.5631
+  },
+  {
+   "state": "Tripura",
+   "year": 1998,
+   "monsoon_departure_pct": -9.86,
+   "yield_anomaly_detrended": -0.737,
+   "yield_t_ha": 1.8919
+  },
+  {
+   "state": "Uttar Pradesh",
+   "year": 2004,
+   "monsoon_departure_pct": -24.6,
+   "yield_anomaly_detrended": -9.0812,
+   "yield_t_ha": 2.4996
+  },
+  {
+   "state": "Arunachal Pradesh",
+   "year": 2008,
+   "monsoon_departure_pct": -16.14,
+   "yield_anomaly_detrended": -0.0264,
+   "yield_t_ha": 1.5769
+  },
+  {
+   "state": "Arunachal Pradesh",
+   "year": 2013,
+   "monsoon_departure_pct": -35.2,
+   "yield_anomaly_detrended": -11.7834,
+   "yield_t_ha": 1.5101
+  },
+  {
+   "state": "Arunachal Pradesh",
+   "year": 1997,
+   "monsoon_departure_pct": -11.97,
+   "yield_anomaly_detrended": 7.5376,
+   "yield_t_ha": 1.4465
+  },
+  {
+   "state": "Assam",
+   "year": 2004,
+   "monsoon_departure_pct": 8.48,
+   "yield_anomaly_detrended": -8.5537,
+   "yield_t_ha": 1.0662
+  },
+  {
+   "state": "Chandigarh",
+   "year": 2002,
+   "monsoon_departure_pct": -46.68,
+   "yield_anomaly_detrended": 4.9362,
+   "yield_t_ha": 4.7357
+  },
+  {
+   "state": "Chandigarh",
+   "year": 2006,
+   "monsoon_departure_pct": -42.09,
+   "yield_anomaly_detrended": 3.1186,
+   "yield_t_ha": 4.6667
+  },
+  {
+   "state": "Chhattisgarh",
+   "year": 2007,
+   "monsoon_departure_pct": 0.94,
+   "yield_anomaly_detrended": -2.1409,
+   "yield_t_ha": 1.1003
+  },
+  {
+   "state": "Dadra and Nagar Haveli",
+   "year": 2000,
+   "monsoon_departure_pct": -42.28,
+   "yield_anomaly_detrended": 11.7096,
+   "yield_t_ha": 2.1127
+  },
+  {
+   "state": "Dadra and Nagar Haveli",
+   "year": 2003,
+   "monsoon_departure_pct": 30.26,
+   "yield_anomaly_detrended": 2.6408,
+   "yield_t_ha": 1.96
+  },
+  {
+   "state": "Gujarat",
+   "year": 2002,
+   "monsoon_departure_pct": -32.72,
+   "yield_anomaly_detrended": -18.7148,
+   "yield_t_ha": 1.9665
+  },
+  {
+   "state": "Gujarat",
+   "year": 2006,
+   "monsoon_departure_pct": 54.48,
+   "yield_anomaly_detrended": -1.8344,
+   "yield_t_ha": 2.6033
+  },
+  {
+   "state": "Gujarat",
+   "year": 2011,
+   "monsoon_departure_pct": 26.28,
+   "yield_anomaly_detrended": 4.1541,
+   "yield_t_ha": 3.015
+  },
+  {
+   "state": "Himachal Pradesh",
+   "year": 2007,
+   "monsoon_departure_pct": -10.97,
+   "yield_anomaly_detrended": -5.0051,
+   "yield_t_ha": 1.3758
+  },
+  {
+   "state": "Jammu and Kashmir",
+   "year": 2002,
+   "monsoon_departure_pct": -5.24,
+   "yield_anomaly_detrended": 15.3663,
+   "yield_t_ha": 1.6339
+  },
+  {
+   "state": "Jharkhand",
+   "year": 2007,
+   "monsoon_departure_pct": 18.11,
+   "yield_anomaly_detrended": 5.1348,
+   "yield_t_ha": 1.2496
+  },
+  {
+   "state": "Karnataka",
+   "year": 2001,
+   "monsoon_departure_pct": -15.52,
+   "yield_anomaly_detrended": 1.1729,
+   "yield_t_ha": 0.7633
+  },
+  {
+   "state": "Kerala",
+   "year": 2014,
+   "monsoon_departure_pct": 10.71,
+   "yield_anomaly_detrended": null,
+   "yield_t_ha": 3.0
+  },
+  {
+   "state": "Maharashtra",
+   "year": 2012,
+   "monsoon_departure_pct": -10.52,
+   "yield_anomaly_detrended": -4.2876,
+   "yield_t_ha": 1.527
+  },
+  {
+   "state": "Meghalaya",
+   "year": 2012,
+   "monsoon_departure_pct": 9.95,
+   "yield_anomaly_detrended": -1.3872,
+   "yield_t_ha": 1.8276
+  },
+  {
+   "state": "Mizoram",
+   "year": 2004,
+   "monsoon_departure_pct": 8.28,
+   "yield_anomaly_detrended": null,
+   "yield_t_ha": 1.3333
+  },
+  {
+   "state": "Nagaland",
+   "year": 2004,
+   "monsoon_departure_pct": 8.28,
+   "yield_anomaly_detrended": -16.3573,
+   "yield_t_ha": 1.5854
+  },
+  {
+   "state": "Odisha",
+   "year": 1998,
+   "monsoon_departure_pct": -17.37,
+   "yield_anomaly_detrended": -10.1063,
+   "yield_t_ha": 1.1481
+  },
+  {
+   "state": "Rajasthan",
+   "year": 2009,
+   "monsoon_departure_pct": -39.24,
+   "yield_anomaly_detrended": -0.8825,
+   "yield_t_ha": 3.1329
+  },
+  {
+   "state": "Telangana",
+   "year": 2000,
+   "monsoon_departure_pct": 19.92,
+   "yield_anomaly_detrended": -16.5508,
+   "yield_t_ha": 0.5693
+  },
+  {
+   "state": "Telangana",
+   "year": 2003,
+   "monsoon_departure_pct": -1.3,
+   "yield_anomaly_detrended": -26.221,
+   "yield_t_ha": 0.5938
+  },
+  {
+   "state": "Tripura",
+   "year": 2000,
+   "monsoon_departure_pct": -10.51,
+   "yield_anomaly_detrended": 8.1608,
+   "yield_t_ha": 2.0939
+  },
+  {
+   "state": "Tripura",
+   "year": 2003,
+   "monsoon_departure_pct": -6.2,
+   "yield_anomaly_detrended": 2.6668,
+   "yield_t_ha": 2.0223
+  },
+  {
+   "state": "Uttarakhand",
+   "year": 2012,
+   "monsoon_departure_pct": -0.28,
+   "yield_anomaly_detrended": 7.5839,
+   "yield_t_ha": 2.4416
+  },
+  {
+   "state": "West Bengal",
+   "year": 2004,
+   "monsoon_departure_pct": -2.82,
+   "yield_anomaly_detrended": -11.6818,
+   "yield_t_ha": 2.1032
+  },
+  {
+   "state": "Andhra Pradesh",
+   "year": 2009,
+   "monsoon_departure_pct": -13.82,
+   "yield_anomaly_detrended": -39.3901,
+   "yield_t_ha": 0.5405
+  },
+  {
+   "state": "Assam",
+   "year": 2006,
+   "monsoon_departure_pct": -29.14,
+   "yield_anomaly_detrended": -3.8151,
+   "yield_t_ha": 1.1316
+  },
+  {
+   "state": "Assam",
+   "year": 2011,
+   "monsoon_departure_pct": -27.51,
+   "yield_anomaly_detrended": 0.8252,
+   "yield_t_ha": 1.2089
+  },
+  {
+   "state": "Assam",
+   "year": 2014,
+   "monsoon_departure_pct": 0.03,
+   "yield_anomaly_detrended": 0.3719,
+   "yield_t_ha": 1.2167
+  },
+  {
+   "state": "Assam",
+   "year": 2002,
+   "monsoon_departure_pct": -6.76,
+   "yield_anomaly_detrended": -2.589,
+   "yield_t_ha": 1.1287
+  },
+  {
+   "state": "Bihar",
+   "year": 2007,
+   "monsoon_departure_pct": 38.4,
+   "yield_anomaly_detrended": 7.3049,
+   "yield_t_ha": 2.3355
+  },
+  {
+   "state": "Chandigarh",
+   "year": 2004,
+   "monsoon_departure_pct": -23.39,
+   "yield_anomaly_detrended": -11.5546,
+   "yield_t_ha": 4.0
+  },
+  {
+   "state": "Gujarat",
+   "year": 2004,
+   "monsoon_departure_pct": 1.46,
+   "yield_anomaly_detrended": -2.5173,
+   "yield_t_ha": 2.4821
+  },
+  {
+   "state": "Haryana",
+   "year": 2007,
+   "monsoon_departure_pct": -30.8,
+   "yield_anomaly_detrended": -4.2176,
+   "yield_t_ha": 4.1582
+  },
+  {
+   "state": "Jammu and Kashmir",
+   "year": 2004,
+   "monsoon_departure_pct": -35.64,
+   "yield_anomaly_detrended": 28.3355,
+   "yield_t_ha": 1.8904
+  },
+  {
+   "state": "Karnataka",
+   "year": 1999,
+   "monsoon_departure_pct": -10.18,
+   "yield_anomaly_detrended": 15.0197,
+   "yield_t_ha": 0.8329
+  },
+  {
+   "state": "Madhya Pradesh",
+   "year": 2013,
+   "monsoon_departure_pct": 39.46,
+   "yield_anomaly_detrended": 7.6793,
+   "yield_t_ha": 2.5678
+  },
+  {
+   "state": "Madhya Pradesh",
+   "year": 2008,
+   "monsoon_departure_pct": -8.65,
+   "yield_anomaly_detrended": -16.041,
+   "yield_t_ha": 1.8191
+  },
+  {
+   "state": "Madhya Pradesh",
+   "year": 1997,
+   "monsoon_departure_pct": 4.32,
+   "yield_anomaly_detrended": 10.3043,
+   "yield_t_ha": 1.5887
+  },
+  {
+   "state": "Maharashtra",
+   "year": 1998,
+   "monsoon_departure_pct": 13.15,
+   "yield_anomaly_detrended": 3.5088,
+   "yield_t_ha": 1.2885
+  },
+  {
+   "state": "Meghalaya",
+   "year": 1998,
+   "monsoon_departure_pct": 14.21,
+   "yield_anomaly_detrended": -1.8923,
+   "yield_t_ha": 1.6324
+  },
+  {
+   "state": "Nagaland",
+   "year": 2002,
+   "monsoon_departure_pct": -7.88,
+   "yield_anomaly_detrended": 6.063,
+   "yield_t_ha": 2.068
+  },
+  {
+   "state": "Nagaland",
+   "year": 2006,
+   "monsoon_departure_pct": -17.41,
+   "yield_anomaly_detrended": -54.1173,
+   "yield_t_ha": 0.8333
+  },
+  {
+   "state": "Nagaland",
+   "year": 2011,
+   "monsoon_departure_pct": -13.44,
+   "yield_anomaly_detrended": 8.5021,
+   "yield_t_ha": 1.7111
+  },
+  {
+   "state": "Nagaland",
+   "year": 2014,
+   "monsoon_departure_pct": -18.47,
+   "yield_anomaly_detrended": 22.5212,
+   "yield_t_ha": 1.8241
+  },
+  {
+   "state": "Odisha",
+   "year": 2012,
+   "monsoon_departure_pct": 1.95,
+   "yield_anomaly_detrended": 22.9059,
+   "yield_t_ha": 1.9003
+  },
+  {
+   "state": "Punjab",
+   "year": 2005,
+   "monsoon_departure_pct": -11.66,
+   "yield_anomaly_detrended": -5.8839,
+   "yield_t_ha": 4.1791
+  },
+  {
+   "state": "Punjab",
+   "year": 2010,
+   "monsoon_departure_pct": -15.55,
+   "yield_anomaly_detrended": 2.3852,
+   "yield_t_ha": 4.6929
+  },
+  {
+   "state": "Sikkim",
+   "year": 2009,
+   "monsoon_departure_pct": -26.88,
+   "yield_anomaly_detrended": -21.6537,
+   "yield_t_ha": 0.9077
+  },
+  {
+   "state": "Uttar Pradesh",
+   "year": 2007,
+   "monsoon_departure_pct": -31.12,
+   "yield_anomaly_detrended": 0.1124,
+   "yield_t_ha": 2.8173
+  },
+  {
+   "state": "West Bengal",
+   "year": 2002,
+   "monsoon_departure_pct": -2.55,
+   "yield_anomaly_detrended": -4.6577,
+   "yield_t_ha": 2.1893
+  },
+  {
+   "state": "West Bengal",
+   "year": 2006,
+   "monsoon_departure_pct": -1.02,
+   "yield_anomaly_detrended": -7.7389,
+   "yield_t_ha": 2.2813
+  },
+  {
+   "state": "West Bengal",
+   "year": 2011,
+   "monsoon_departure_pct": 2.82,
+   "yield_anomaly_detrended": 3.7239,
+   "yield_t_ha": 2.7653
+  },
+  {
+   "state": "West Bengal",
+   "year": 2014,
+   "monsoon_departure_pct": -13.13,
+   "yield_anomaly_detrended": 0.2695,
+   "yield_t_ha": 2.8068
+  },
+  {
+   "state": "Arunachal Pradesh",
+   "year": 2004,
+   "monsoon_departure_pct": -12.25,
+   "yield_anomaly_detrended": 4.4054,
+   "yield_t_ha": 1.5549
+  },
+  {
+   "state": "Assam",
+   "year": 2008,
+   "monsoon_departure_pct": -1.24,
+   "yield_anomaly_detrended": -8.0412,
+   "yield_t_ha": 1.0899
+  },
+  {
+   "state": "Assam",
+   "year": 2013,
+   "monsoon_departure_pct": -31.21,
+   "yield_anomaly_detrended": 7.0769,
+   "yield_t_ha": 1.2924
+  },
+  {
+   "state": "Assam",
+   "year": 1997,
+   "monsoon_departure_pct": 3.42,
+   "yield_anomaly_detrended": 13.5238,
+   "yield_t_ha": 1.2994
+  },
+  {
+   "state": "Chhattisgarh",
+   "year": 2009,
+   "monsoon_departure_pct": -26.31,
+   "yield_anomaly_detrended": -9.1763,
+   "yield_t_ha": 1.0894
+  },
+  {
+   "state": "Dadra and Nagar Haveli",
+   "year": 1999,
+   "monsoon_departure_pct": -44.63,
+   "yield_anomaly_detrended": -7.4499,
+   "yield_t_ha": 1.7287
+  },
+  {
+   "state": "Madhya Pradesh",
+   "year": 2011,
+   "monsoon_departure_pct": 23.08,
+   "yield_anomaly_detrended": 25.9869,
+   "yield_t_ha": 2.7698
+  },
+  {
+   "state": "Madhya Pradesh",
+   "year": 2006,
+   "monsoon_departure_pct": 3.33,
+   "yield_anomaly_detrended": -7.8014,
+   "yield_t_ha": 1.8395
+  },
+  {
+   "state": "Madhya Pradesh",
+   "year": 2002,
+   "monsoon_departure_pct": -20.36,
+   "yield_anomaly_detrended": -14.6666,
+   "yield_t_ha": 1.459
+  },
+  {
+   "state": "Maharashtra",
+   "year": 2005,
+   "monsoon_departure_pct": 25.82,
+   "yield_anomaly_detrended": -1.3498,
+   "yield_t_ha": 1.3944
+  },
+  {
+   "state": "Maharashtra",
+   "year": 2010,
+   "monsoon_departure_pct": 24.97,
+   "yield_anomaly_detrended": 16.085,
+   "yield_t_ha": 1.7609
+  },
+  {
+   "state": "Meghalaya",
+   "year": 2005,
+   "monsoon_departure_pct": -10.55,
+   "yield_anomaly_detrended": 1.6084,
+   "yield_t_ha": 1.7881
+  },
+  {
+   "state": "Meghalaya",
+   "year": 2010,
+   "monsoon_departure_pct": -0.88,
+   "yield_anomaly_detrended": -1.9264,
+   "yield_t_ha": 1.7913
+  },
+  {
+   "state": "Mizoram",
+   "year": 1997,
+   "monsoon_departure_pct": 3.33,
+   "yield_anomaly_detrended": null,
+   "yield_t_ha": 0.5
+  },
+  {
+   "state": "Nagaland",
+   "year": 2008,
+   "monsoon_departure_pct": -18.08,
+   "yield_anomaly_detrended": -11.1033,
+   "yield_t_ha": 1.5
+  },
+  {
+   "state": "Nagaland",
+   "year": 2013,
+   "monsoon_departure_pct": -34.41,
+   "yield_anomaly_detrended": 19.9487,
+   "yield_t_ha": 1.8233
+  },
+  {
+   "state": "Punjab",
+   "year": 1998,
+   "monsoon_departure_pct": -7.53,
+   "yield_anomaly_detrended": 2.2752,
+   "yield_t_ha": 4.3319
+  },
+  {
+   "state": "Rajasthan",
+   "year": 2007,
+   "monsoon_departure_pct": -5.05,
+   "yield_anomaly_detrended": -10.1558,
+   "yield_t_ha": 2.749
+  },
+  {
+   "state": "Telangana",
+   "year": 1999,
+   "monsoon_departure_pct": -11.14,
+   "yield_anomaly_detrended": -0.0985,
+   "yield_t_ha": 0.6701
+  },
+  {
+   "state": "Tripura",
+   "year": 1999,
+   "monsoon_departure_pct": -0.43,
+   "yield_anomaly_detrended": 0.0452,
+   "yield_t_ha": 1.92
+  },
+  {
+   "state": "Uttarakhand",
+   "year": 2005,
+   "monsoon_departure_pct": -1.39,
+   "yield_anomaly_detrended": -16.2985,
+   "yield_t_ha": 1.6934
+  },
+  {
+   "state": "Uttarakhand",
+   "year": 2010,
+   "monsoon_departure_pct": 16.51,
+   "yield_anomaly_detrended": 8.0508,
+   "yield_t_ha": 2.3784
+  },
+  {
+   "state": "West Bengal",
+   "year": 1997,
+   "monsoon_departure_pct": 2.27,
+   "yield_anomaly_detrended": 4.6653,
+   "yield_t_ha": 2.2061
+  },
+  {
+   "state": "West Bengal",
+   "year": 2008,
+   "monsoon_departure_pct": 3.8,
+   "yield_anomaly_detrended": -2.5093,
+   "yield_t_ha": 2.4904
+  },
+  {
+   "state": "West Bengal",
+   "year": 2013,
+   "monsoon_departure_pct": -10.73,
+   "yield_anomaly_detrended": 1.675,
+   "yield_t_ha": 2.7991
+  },
+  {
+   "state": "Arunachal Pradesh",
+   "year": 2009,
+   "monsoon_departure_pct": -38.2,
+   "yield_anomaly_detrended": -6.2596,
+   "yield_t_ha": 1.5047
+  },
+  {
+   "state": "Assam",
+   "year": 2007,
+   "monsoon_departure_pct": 15.83,
+   "yield_anomaly_detrended": 6.7886,
+   "yield_t_ha": 1.2627
+  },
+  {
+   "state": "Bihar",
+   "year": 2002,
+   "monsoon_departure_pct": -4.67,
+   "yield_anomaly_detrended": -5.8189,
+   "yield_t_ha": 1.8962
+  },
+  {
+   "state": "Bihar",
+   "year": 2006,
+   "monsoon_departure_pct": -5.37,
+   "yield_anomaly_detrended": -7.2238,
+   "yield_t_ha": 2.001
+  },
+  {
+   "state": "Bihar",
+   "year": 2011,
+   "monsoon_departure_pct": -2.48,
+   "yield_anomaly_detrended": 35.2875,
+   "yield_t_ha": 3.0492
+  },
+  {
+   "state": "Bihar",
+   "year": 2014,
+   "monsoon_departure_pct": -14.24,
+   "yield_anomaly_detrended": -36.7513,
+   "yield_t_ha": 1.6572
+  },
+  {
+   "state": "Chhattisgarh",
+   "year": 2004,
+   "monsoon_departure_pct": -12.28,
+   "yield_anomaly_detrended": -15.7792,
+   "yield_t_ha": 0.8586
+  },
+  {
+   "state": "Dadra and Nagar Haveli",
+   "year": 2012,
+   "monsoon_departure_pct": -20.1,
+   "yield_anomaly_detrended": 0.8369,
+   "yield_t_ha": 2.0
+  },
+  {
+   "state": "Haryana",
+   "year": 2002,
+   "monsoon_departure_pct": -46.68,
+   "yield_anomaly_detrended": 0.1949,
+   "yield_t_ha": 4.0527
+  },
+  {
+   "state": "Haryana",
+   "year": 2006,
+   "monsoon_departure_pct": -42.09,
+   "yield_anomaly_detrended": -1.046,
+   "yield_t_ha": 4.2317
+  },
+  {
+   "state": "Haryana",
+   "year": 2011,
+   "monsoon_departure_pct": -3.01,
+   "yield_anomaly_detrended": 15.0031,
+   "yield_t_ha": 5.1827
+  },
+  {
+   "state": "Himachal Pradesh",
+   "year": 2004,
+   "monsoon_departure_pct": -34.02,
+   "yield_anomaly_detrended": 34.0385,
+   "yield_t_ha": 1.8692
+  },
+  {
+   "state": "Jharkhand",
+   "year": 2004,
+   "monsoon_departure_pct": -11.61,
+   "yield_anomaly_detrended": -1.0569,
+   "yield_t_ha": 1.2562
+  },
+  {
+   "state": "Maharashtra",
+   "year": 2000,
+   "monsoon_departure_pct": -3.26,
+   "yield_anomaly_detrended": -2.3603,
+   "yield_t_ha": 1.2564
+  },
+  {
+   "state": "Maharashtra",
+   "year": 2003,
+   "monsoon_departure_pct": -2.26,
+   "yield_anomaly_detrended": -13.8613,
+   "yield_t_ha": 1.1708
+  },
+  {
+   "state": "Meghalaya",
+   "year": 2000,
+   "monsoon_departure_pct": -2.26,
+   "yield_anomaly_detrended": -3.2268,
+   "yield_t_ha": 1.6351
+  },
+  {
+   "state": "Meghalaya",
+   "year": 2003,
+   "monsoon_departure_pct": -7.73,
+   "yield_anomaly_detrended": 3.011,
+   "yield_t_ha": 1.7865
+  },
+  {
+   "state": "Nagaland",
+   "year": 2007,
+   "monsoon_departure_pct": 10.5,
+   "yield_anomaly_detrended": -9.9187,
+   "yield_t_ha": 1.5652
+  },
+  {
+   "state": "Punjab",
+   "year": 2001,
+   "monsoon_departure_pct": -23.67,
+   "yield_anomaly_detrended": 4.7849,
+   "yield_t_ha": 4.5319
+  },
+  {
+   "state": "Rajasthan",
+   "year": 1997,
+   "monsoon_departure_pct": -11.0,
+   "yield_anomaly_detrended": 3.6384,
+   "yield_t_ha": 2.5006
+  },
+  {
+   "state": "Rajasthan",
+   "year": 2008,
+   "monsoon_departure_pct": 5.23,
+   "yield_anomaly_detrended": 2.9213,
+   "yield_t_ha": 3.1754
+  },
+  {
+   "state": "Tamil Nadu",
+   "year": 2000,
+   "monsoon_departure_pct": 18.62,
+   "yield_anomaly_detrended": null,
+   "yield_t_ha": 0.4839
+  },
+  {
+   "state": "Tripura",
+   "year": 2012,
+   "monsoon_departure_pct": -16.46,
+   "yield_anomaly_detrended": 19.8038,
+   "yield_t_ha": 2.476
+  },
+  {
+   "state": "Uttar Pradesh",
+   "year": 2002,
+   "monsoon_departure_pct": -27.66,
+   "yield_anomaly_detrended": -4.2823,
+   "yield_t_ha": 2.5915
+  },
+  {
+   "state": "Uttar Pradesh",
+   "year": 2006,
+   "monsoon_departure_pct": -34.0,
+   "yield_anomaly_detrended": -0.9758,
+   "yield_t_ha": 2.7663
+  },
+  {
+   "state": "Uttar Pradesh",
+   "year": 2011,
+   "monsoon_departure_pct": -5.02,
+   "yield_anomaly_detrended": 13.6868,
+   "yield_t_ha": 3.2774
+  },
+  {
+   "state": "Uttar Pradesh",
+   "year": 2014,
+   "monsoon_departure_pct": -45.29,
+   "yield_anomaly_detrended": -33.2052,
+   "yield_t_ha": 2.0368
+  },
+  {
+   "state": "Uttarakhand",
+   "year": 2000,
+   "monsoon_departure_pct": 36.17,
+   "yield_anomaly_detrended": 1.774,
+   "yield_t_ha": 1.8843
+  },
+  {
+   "state": "Uttarakhand",
+   "year": 2003,
+   "monsoon_departure_pct": 22.34,
+   "yield_anomaly_detrended": -2.6095,
+   "yield_t_ha": 1.9032
+  },
+  {
+   "state": "West Bengal",
+   "year": 2007,
+   "monsoon_departure_pct": 16.93,
+   "yield_anomaly_detrended": 3.8307,
+   "yield_t_ha": 2.6016
+  },
+  {
+   "state": "Andhra Pradesh",
+   "year": 2002,
+   "monsoon_departure_pct": -33.44,
+   "yield_anomaly_detrended": 47.8861,
+   "yield_t_ha": 0.9227
+  },
+  {
+   "state": "Andhra Pradesh",
+   "year": 2006,
+   "monsoon_departure_pct": -1.1,
+   "yield_anomaly_detrended": -67.9859,
+   "yield_t_ha": 0.2623
+  },
+  {
+   "state": "Andhra Pradesh",
+   "year": 2011,
+   "monsoon_departure_pct": -3.72,
+   "yield_anomaly_detrended": 45.3891,
+   "yield_t_ha": 1.1661
+  },
+  {
+   "state": "Andhra Pradesh",
+   "year": 2014,
+   "monsoon_departure_pct": -21.09,
+   "yield_anomaly_detrended": -22.2217,
+   "yield_t_ha": 0.8
+  },
+  {
+   "state": "Arunachal Pradesh",
+   "year": 2007,
+   "monsoon_departure_pct": 21.45,
+   "yield_anomaly_detrended": -4.4296,
+   "yield_t_ha": 1.4879
+  },
+  {
+   "state": "Assam",
+   "year": 2009,
+   "monsoon_departure_pct": -13.58,
+   "yield_anomaly_detrended": -8.636,
+   "yield_t_ha": 1.0871
+  },
+  {
+   "state": "Chhattisgarh",
+   "year": 2013,
+   "monsoon_departure_pct": 0.31,
+   "yield_anomaly_detrended": 2.3039,
+   "yield_t_ha": 1.3401
+  },
+  {
+   "state": "Chhattisgarh",
+   "year": 2008,
+   "monsoon_departure_pct": -10.29,
+   "yield_anomaly_detrended": -11.992,
+   "yield_t_ha": 1.0273
+  },
+  {
+   "state": "Dadra and Nagar Haveli",
+   "year": 2005,
+   "monsoon_departure_pct": 48.64,
+   "yield_anomaly_detrended": 3.8268,
+   "yield_t_ha": 2.0
+  },
+  {
+   "state": "Dadra and Nagar Haveli",
+   "year": 2010,
+   "monsoon_departure_pct": 17.04,
+   "yield_anomaly_detrended": 13.4618,
+   "yield_t_ha": 2.2308
+  },
+  {
+   "state": "Himachal Pradesh",
+   "year": 2008,
+   "monsoon_departure_pct": 5.77,
+   "yield_anomaly_detrended": -29.0837,
+   "yield_t_ha": 1.0589
+  },
+  {
+   "state": "Karnataka",
+   "year": 1998,
+   "monsoon_departure_pct": 12.35,
+   "yield_anomaly_detrended": 15.9898,
+   "yield_t_ha": 0.8158
+  },
+  {
+   "state": "Maharashtra",
+   "year": 1999,
+   "monsoon_departure_pct": -2.22,
+   "yield_anomaly_detrended": 7.4888,
+   "yield_t_ha": 1.3687
+  },
+  {
+   "state": "Nagaland",
+   "year": 2009,
+   "monsoon_departure_pct": -19.61,
+   "yield_anomaly_detrended": -25.7119,
+   "yield_t_ha": 1.199
+  },
+  {
+   "state": "Odisha",
+   "year": 2001,
+   "monsoon_departure_pct": 26.69,
+   "yield_anomaly_detrended": 11.0433,
+   "yield_t_ha": 1.515
+  },
+  {
+   "state": "Rajasthan",
+   "year": 2004,
+   "monsoon_departure_pct": -19.36,
+   "yield_anomaly_detrended": -0.0981,
+   "yield_t_ha": 2.8389
+  },
+  {
+   "state": "Sikkim",
+   "year": 2002,
+   "monsoon_departure_pct": -10.48,
+   "yield_anomaly_detrended": -2.0028,
+   "yield_t_ha": 1.2485
+  },
+  {
+   "state": "Sikkim",
+   "year": 2006,
+   "monsoon_departure_pct": -21.29,
+   "yield_anomaly_detrended": 39.8442,
+   "yield_t_ha": 1.6238
+  },
+  {
+   "state": "Sikkim",
+   "year": 2011,
+   "monsoon_departure_pct": -12.3,
+   "yield_anomaly_detrended": -4.0219,
+   "yield_t_ha": 1.06
+  },
+  {
+   "state": "Sikkim",
+   "year": 2014,
+   "monsoon_departure_pct": -12.11,
+   "yield_anomaly_detrended": 2.7307,
+   "yield_t_ha": 1.0769
+  },
+  {
+   "state": "Tamil Nadu",
+   "year": 1999,
+   "monsoon_departure_pct": -26.69,
+   "yield_anomaly_detrended": null,
+   "yield_t_ha": 0.4706
+  },
+  {
+   "state": "Telangana",
+   "year": 2005,
+   "monsoon_departure_pct": 10.39,
+   "yield_anomaly_detrended": -6.7749,
+   "yield_t_ha": 0.8234
+  },
+  {
+   "state": "Telangana",
+   "year": 2010,
+   "monsoon_departure_pct": 34.21,
+   "yield_anomaly_detrended": 29.4637,
+   "yield_t_ha": 1.2952
+  },
+  {
+   "state": "Tripura",
+   "year": 2005,
+   "monsoon_departure_pct": -24.79,
+   "yield_anomaly_detrended": -8.8034,
+   "yield_t_ha": 1.8194
+  },
+  {
+   "state": "Tripura",
+   "year": 2010,
+   "monsoon_departure_pct": -2.33,
+   "yield_anomaly_detrended": -2.0828,
+   "yield_t_ha": 2.0158
+  },
+  {
+   "state": "West Bengal",
+   "year": 2009,
+   "monsoon_departure_pct": -22.19,
+   "yield_anomaly_detrended": 3.6432,
+   "yield_t_ha": 2.6802
+  },
+  {
+   "state": "Andhra Pradesh",
+   "year": 1998,
+   "monsoon_departure_pct": 30.11,
+   "yield_anomaly_detrended": 8.8143,
+   "yield_t_ha": 0.5455
+  },
+  {
+   "state": "Arunachal Pradesh",
+   "year": 2000,
+   "monsoon_departure_pct": -8.29,
+   "yield_anomaly_detrended": 1.1112,
+   "yield_t_ha": 1.416
+  },
+  {
+   "state": "Arunachal Pradesh",
+   "year": 2003,
+   "monsoon_departure_pct": -7.92,
+   "yield_anomaly_detrended": 3.7602,
+   "yield_t_ha": 1.5229
+  },
+  {
+   "state": "Assam",
+   "year": 1999,
+   "monsoon_departure_pct": 0.29,
+   "yield_anomaly_detrended": 11.0669,
+   "yield_t_ha": 1.2788
+  },
+  {
+   "state": "Chandigarh",
+   "year": 2001,
+   "monsoon_departure_pct": -17.04,
+   "yield_anomaly_detrended": -0.9718,
+   "yield_t_ha": 4.4667
+  },
+  {
+   "state": "Chhattisgarh",
+   "year": 2005,
+   "monsoon_departure_pct": -4.96,
+   "yield_anomaly_detrended": -17.0096,
+   "yield_t_ha": 0.8776
+  },
+  {
+   "state": "Chhattisgarh",
+   "year": 2010,
+   "monsoon_departure_pct": 1.37,
+   "yield_anomaly_detrended": -4.2508,
+   "yield_t_ha": 1.174
+  },
+  {
+   "state": "Dadra and Nagar Haveli",
+   "year": 2008,
+   "monsoon_departure_pct": 1.07,
+   "yield_anomaly_detrended": -5.9557,
+   "yield_t_ha": 1.8333
+  },
+  {
+   "state": "Dadra and Nagar Haveli",
+   "year": 2013,
+   "monsoon_departure_pct": 19.79,
+   "yield_anomaly_detrended": 0.4097,
+   "yield_t_ha": 2.0
+  },
+  {
+   "state": "Gujarat",
+   "year": 2001,
+   "monsoon_departure_pct": -2.61,
+   "yield_anomaly_detrended": 1.7527,
+   "yield_t_ha": 2.435
+  },
+  {
+   "state": "Himachal Pradesh",
+   "year": 2005,
+   "monsoon_departure_pct": -9.64,
+   "yield_anomaly_detrended": -28.6424,
+   "yield_t_ha": 1.0207
+  },
+  {
+   "state": "Himachal Pradesh",
+   "year": 2010,
+   "monsoon_departure_pct": 20.11,
+   "yield_anomaly_detrended": 16.8578,
+   "yield_t_ha": 1.7212
+  },
+  {
+   "state": "Jammu and Kashmir",
+   "year": 2001,
+   "monsoon_departure_pct": 6.02,
+   "yield_anomaly_detrended": -2.4583,
+   "yield_t_ha": 1.3212
+  },
+  {
+   "state": "Jharkhand",
+   "year": 2005,
+   "monsoon_departure_pct": -25.39,
+   "yield_anomaly_detrended": -17.7287,
+   "yield_t_ha": 1.0186
+  },
+  {
+   "state": "Jharkhand",
+   "year": 2010,
+   "monsoon_departure_pct": -44.64,
+   "yield_anomaly_detrended": -0.7689,
+   "yield_t_ha": 1.091
+  },
+  {
+   "state": "Karnataka",
+   "year": 2002,
+   "monsoon_departure_pct": -34.23,
+   "yield_anomaly_detrended": -20.6553,
+   "yield_t_ha": 0.5985
+  },
+  {
+   "state": "Karnataka",
+   "year": 2006,
+   "monsoon_departure_pct": -4.24,
+   "yield_anomaly_detrended": -5.7743,
+   "yield_t_ha": 0.8305
+  },
+  {
+   "state": "Karnataka",
+   "year": 2011,
+   "monsoon_departure_pct": -0.54,
+   "yield_anomaly_detrended": -13.467,
+   "yield_t_ha": 0.8912
+  },
+  {
+   "state": "Karnataka",
+   "year": 2014,
+   "monsoon_departure_pct": 1.09,
+   "yield_anomaly_detrended": 26.4883,
+   "yield_t_ha": 1.3162
+  },
+  {
+   "state": "Maharashtra",
+   "year": 2009,
+   "monsoon_departure_pct": -19.53,
+   "yield_anomaly_detrended": 7.0173,
+   "yield_t_ha": 1.61
+  },
+  {
+   "state": "Meghalaya",
+   "year": 2009,
+   "monsoon_departure_pct": -13.58,
+   "yield_anomaly_detrended": -2.2178,
+   "yield_t_ha": 1.7728
+  },
+  {
+   "state": "Mizoram",
+   "year": 1999,
+   "monsoon_departure_pct": -0.43,
+   "yield_anomaly_detrended": null,
+   "yield_t_ha": 0.8837
+  },
+  {
+   "state": "Sikkim",
+   "year": 1998,
+   "monsoon_departure_pct": 34.33,
+   "yield_anomaly_detrended": -49.9216,
+   "yield_t_ha": 0.808
+  },
+  {
+   "state": "Telangana",
+   "year": 1997,
+   "monsoon_departure_pct": -29.71,
+   "yield_anomaly_detrended": -6.9175,
+   "yield_t_ha": 0.5446
+  },
+  {
+   "state": "Telangana",
+   "year": 2008,
+   "monsoon_departure_pct": 6.19,
+   "yield_anomaly_detrended": 21.8264,
+   "yield_t_ha": 1.163
+  },
+  {
+   "state": "Telangana",
+   "year": 2013,
+   "monsoon_departure_pct": 31.58,
+   "yield_anomaly_detrended": -65.1605,
+   "yield_t_ha": 0.6203
+  },
+  {
+   "state": "Tripura",
+   "year": 2008,
+   "monsoon_departure_pct": -18.08,
+   "yield_anomaly_detrended": -7.5565,
+   "yield_t_ha": 1.8819
+  },
+  {
+   "state": "Tripura",
+   "year": 2013,
+   "monsoon_departure_pct": -34.41,
+   "yield_anomaly_detrended": -4.7736,
+   "yield_t_ha": 2.0
+  },
+  {
+   "state": "Uttarakhand",
+   "year": 2009,
+   "monsoon_departure_pct": -43.45,
+   "yield_anomaly_detrended": 2.3521,
+   "yield_t_ha": 2.2243
+  },
+  {
+   "state": "West Bengal",
+   "year": 1999,
+   "monsoon_departure_pct": 24.08,
+   "yield_anomaly_detrended": 6.6177,
+   "yield_t_ha": 2.3363
+  },
+  {
+   "state": "Arunachal Pradesh",
+   "year": 2006,
+   "monsoon_departure_pct": -22.55,
+   "yield_anomaly_detrended": 3.3554,
+   "yield_t_ha": 1.5836
+  },
+  {
+   "state": "Arunachal Pradesh",
+   "year": 2011,
+   "monsoon_departure_pct": -23.07,
+   "yield_anomaly_detrended": 7.4391,
+   "yield_t_ha": 1.7568
+  },
+  {
+   "state": "Arunachal Pradesh",
+   "year": 2002,
+   "monsoon_departure_pct": -13.88,
+   "yield_anomaly_detrended": 4.9868,
+   "yield_t_ha": 1.5192
+  },
+  {
+   "state": "Arunachal Pradesh",
+   "year": 2014,
+   "monsoon_departure_pct": -2.69,
+   "yield_anomaly_detrended": 17.3504,
+   "yield_t_ha": 1.9737
+  },
+  {
+   "state": "Bihar",
+   "year": 2009,
+   "monsoon_departure_pct": -28.47,
+   "yield_anomaly_detrended": -8.2059,
+   "yield_t_ha": 2.0811
+  },
+  {
+   "state": "Chandigarh",
+   "year": 2008,
+   "monsoon_departure_pct": 33.75,
+   "yield_anomaly_detrended": -0.7267,
+   "yield_t_ha": 4.5
+  },
+  {
+   "state": "Dadra and Nagar Haveli",
+   "year": 2001,
+   "monsoon_departure_pct": -8.25,
+   "yield_anomaly_detrended": 3.5228,
+   "yield_t_ha": 1.9605
+  },
+  {
+   "state": "Gujarat",
+   "year": 1997,
+   "monsoon_departure_pct": 20.41,
+   "yield_anomaly_detrended": 7.4911,
+   "yield_t_ha": 2.3733
+  },
+  {
+   "state": "Gujarat",
+   "year": 2008,
+   "monsoon_departure_pct": 11.45,
+   "yield_anomaly_detrended": -14.8754,
+   "yield_t_ha": 2.3755
+  },
+  {
+   "state": "Haryana",
+   "year": 2009,
+   "monsoon_departure_pct": -23.65,
+   "yield_anomaly_detrended": -5.6089,
+   "yield_t_ha": 4.2158
+  },
+  {
+   "state": "Jammu and Kashmir",
+   "year": 1997,
+   "monsoon_departure_pct": 7.41,
+   "yield_anomaly_detrended": 21.5214,
+   "yield_t_ha": 1.6204
+  },
+  {
+   "state": "Jammu and Kashmir",
+   "year": 2008,
+   "monsoon_departure_pct": 18.77,
+   "yield_anomaly_detrended": 16.0735,
+   "yield_t_ha": 1.7818
+  },
+  {
+   "state": "Jammu and Kashmir",
+   "year": 2013,
+   "monsoon_departure_pct": -9.57,
+   "yield_anomaly_detrended": -2.7672,
+   "yield_t_ha": 1.5889
+  },
+  {
+   "state": "Karnataka",
+   "year": 2000,
+   "monsoon_departure_pct": 4.15,
+   "yield_anomaly_detrended": 24.1802,
+   "yield_t_ha": 0.9383
+  },
+  {
+   "state": "Karnataka",
+   "year": 2003,
+   "monsoon_departure_pct": -26.46,
+   "yield_anomaly_detrended": -31.0415,
+   "yield_t_ha": 0.5335
+  },
+  {
+   "state": "Madhya Pradesh",
+   "year": 2004,
+   "monsoon_departure_pct": -10.62,
+   "yield_anomaly_detrended": -5.772,
+   "yield_t_ha": 1.7478
+  },
+  {
+   "state": "Odisha",
+   "year": 2005,
+   "monsoon_departure_pct": 1.96,
+   "yield_anomaly_detrended": -4.2356,
+   "yield_t_ha": 1.3688
+  },
+  {
+   "state": "Odisha",
+   "year": 2010,
+   "monsoon_departure_pct": -14.26,
+   "yield_anomaly_detrended": -4.5255,
+   "yield_t_ha": 1.461
+  },
+  {
+   "state": "Punjab",
+   "year": 2012,
+   "monsoon_departure_pct": -18.88,
+   "yield_anomaly_detrended": 1.7446,
+   "yield_t_ha": 4.7239
+  },
+  {
+   "state": "Sikkim",
+   "year": 2007,
+   "monsoon_departure_pct": -3.63,
+   "yield_anomaly_detrended": -16.5108,
+   "yield_t_ha": 1.0
+  },
+  {
+   "state": "Sikkim",
+   "year": 2015,
+   "monsoon_departure_pct": -11.15,
+   "yield_anomaly_detrended": 3.9242,
+   "yield_t_ha": 1.0712
+  },
+  {
+   "state": "Telangana",
+   "year": 2001,
+   "monsoon_departure_pct": -13.74,
+   "yield_anomaly_detrended": -6.443,
+   "yield_t_ha": 0.6873
+  },
+  {
+   "state": "Tripura",
+   "year": 2001,
+   "monsoon_departure_pct": -12.18,
+   "yield_anomaly_detrended": 3.4245,
+   "yield_t_ha": 2.0123
+  },
+  {
+   "state": "Uttar Pradesh",
+   "year": 2009,
+   "monsoon_departure_pct": -39.21,
+   "yield_anomaly_detrended": -0.3371,
+   "yield_t_ha": 2.8463
+  },
+  {
+   "state": "Andhra Pradesh",
+   "year": 2001,
+   "monsoon_departure_pct": -8.73,
+   "yield_anomaly_detrended": 17.8869,
+   "yield_t_ha": 0.6929
+  },
+  {
+   "state": "Arunachal Pradesh",
+   "year": 2005,
+   "monsoon_departure_pct": -25.31,
+   "yield_anomaly_detrended": 2.231,
+   "yield_t_ha": 1.5443
+  },
+  {
+   "state": "Arunachal Pradesh",
+   "year": 2010,
+   "monsoon_departure_pct": -8.09,
+   "yield_anomaly_detrended": -2.2682,
+   "yield_t_ha": 1.5875
+  },
+  {
+   "state": "Assam",
+   "year": 2012,
+   "monsoon_departure_pct": 9.95,
+   "yield_anomaly_detrended": 8.1069,
+   "yield_t_ha": 1.3003
+  },
+  {
+   "state": "Chandigarh",
+   "year": 1998,
+   "monsoon_departure_pct": 18.14,
+   "yield_anomaly_detrended": -0.0187,
+   "yield_t_ha": 4.5
+  },
+  {
+   "state": "Chhattisgarh",
+   "year": 2000,
+   "monsoon_departure_pct": -23.23,
+   "yield_anomaly_detrended": 11.4926,
+   "yield_t_ha": 1.0211
+  },
+  {
+   "state": "Chhattisgarh",
+   "year": 2003,
+   "monsoon_departure_pct": 27.91,
+   "yield_anomaly_detrended": 6.7002,
+   "yield_t_ha": 1.0662
+  },
+  {
+   "state": "Dadra and Nagar Haveli",
+   "year": 2007,
+   "monsoon_departure_pct": 33.06,
+   "yield_anomaly_detrended": -5.5285,
+   "yield_t_ha": 1.8333
+  },
+  {
+   "state": "Gujarat",
+   "year": 1998,
+   "monsoon_departure_pct": -2.7,
+   "yield_anomaly_detrended": 7.0359,
+   "yield_t_ha": 2.4137
+  },
+  {
+   "state": "Himachal Pradesh",
+   "year": 2000,
+   "monsoon_departure_pct": -9.7,
+   "yield_anomaly_detrended": -45.0774,
+   "yield_t_ha": 0.7206
+  },
+  {
+   "state": "Himachal Pradesh",
+   "year": 2003,
+   "monsoon_departure_pct": -13.45,
+   "yield_anomaly_detrended": -1.8566,
+   "yield_t_ha": 1.3601
+  },
+  {
+   "state": "Jharkhand",
+   "year": 2003,
+   "monsoon_departure_pct": -16.83,
+   "yield_anomaly_detrended": 2.6083,
+   "yield_t_ha": 1.3304
+  },
+  {
+   "state": "Maharashtra",
+   "year": 2004,
+   "monsoon_departure_pct": -6.07,
+   "yield_anomaly_detrended": -3.1304,
+   "yield_t_ha": 1.3448
+  },
+  {
+   "state": "Meghalaya",
+   "year": 2004,
+   "monsoon_departure_pct": 8.48,
+   "yield_anomaly_detrended": 3.7068,
+   "yield_t_ha": 1.8123
+  },
+  {
+   "state": "Nagaland",
+   "year": 2012,
+   "monsoon_departure_pct": -16.46,
+   "yield_anomaly_detrended": 16.1613,
+   "yield_t_ha": 1.8012
+  },
+  {
+   "state": "Odisha",
+   "year": 2002,
+   "monsoon_departure_pct": -17.77,
+   "yield_anomaly_detrended": -8.643,
+   "yield_t_ha": 1.2466
+  },
+  {
+   "state": "Odisha",
+   "year": 2006,
+   "monsoon_departure_pct": 33.37,
+   "yield_anomaly_detrended": 2.2476,
+   "yield_t_ha": 1.4828
+  },
+  {
+   "state": "Odisha",
+   "year": 2011,
+   "monsoon_departure_pct": 3.16,
+   "yield_anomaly_detrended": 6.4401,
+   "yield_t_ha": 1.6405
+  },
+  {
+   "state": "Odisha",
+   "year": 2014,
+   "monsoon_departure_pct": 11.01,
+   "yield_anomaly_detrended": 1.6325,
+   "yield_t_ha": 1.628
+  },
+  {
+   "state": "Rajasthan",
+   "year": 1999,
+   "monsoon_departure_pct": -38.28,
+   "yield_anomaly_detrended": 0.5165,
+   "yield_t_ha": 2.5402
+  },
+  {
+   "state": "Sikkim",
+   "year": 2001,
+   "monsoon_departure_pct": -18.34,
+   "yield_anomaly_detrended": -7.8912,
+   "yield_t_ha": 1.2038
+  },
+  {
+   "state": "Telangana",
+   "year": 2007,
+   "monsoon_departure_pct": -3.09,
+   "yield_anomaly_detrended": 6.2499,
+   "yield_t_ha": 1.0
+  },
+  {
+   "state": "Tripura",
+   "year": 2007,
+   "monsoon_departure_pct": 10.5,
+   "yield_anomaly_detrended": -8.7035,
+   "yield_t_ha": 1.8465
+  },
+  {
+   "state": "Uttarakhand",
+   "year": 2004,
+   "monsoon_departure_pct": -11.29,
+   "yield_anomaly_detrended": 3.4448,
+   "yield_t_ha": 2.0646
+  },
+  {
+   "state": "West Bengal",
+   "year": 2012,
+   "monsoon_departure_pct": -10.45,
+   "yield_anomaly_detrended": 2.8612,
+   "yield_t_ha": 2.7861
+  },
+  {
+   "state": "Arunachal Pradesh",
+   "year": 2012,
+   "monsoon_departure_pct": 29.26,
+   "yield_anomaly_detrended": -11.0836,
+   "yield_t_ha": 1.4985
+  },
+  {
+   "state": "Assam",
+   "year": 2005,
+   "monsoon_departure_pct": -10.55,
+   "yield_anomaly_detrended": -8.141,
+   "yield_t_ha": 1.0755
+  },
+  {
+   "state": "Assam",
+   "year": 2010,
+   "monsoon_departure_pct": -0.88,
+   "yield_anomaly_detrended": 5.0976,
+   "yield_t_ha": 1.2556
+  },
+  {
+   "state": "Bihar",
+   "year": 2001,
+   "monsoon_departure_pct": -4.01,
+   "yield_anomaly_detrended": 3.8192,
+   "yield_t_ha": 2.0624
+  },
+  {
+   "state": "Dadra and Nagar Haveli",
+   "year": 2009,
+   "monsoon_departure_pct": -31.52,
+   "yield_anomaly_detrended": -27.0282,
+   "yield_t_ha": 1.4286
+  },
+  {
+   "state": "Haryana",
+   "year": 2001,
+   "monsoon_departure_pct": -17.04,
+   "yield_anomaly_detrended": 2.8121,
+   "yield_t_ha": 4.1033
+  },
+  {
+   "state": "Himachal Pradesh",
+   "year": 1999,
+   "monsoon_departure_pct": 13.58,
+   "yield_anomaly_detrended": 17.9605,
+   "yield_t_ha": 1.574
+  },
+  {
+   "state": "Madhya Pradesh",
+   "year": 1998,
+   "monsoon_departure_pct": -5.88,
+   "yield_anomaly_detrended": 18.6831,
+   "yield_t_ha": 1.804
+  },
+  {
+   "state": "Maharashtra",
+   "year": 1997,
+   "monsoon_departure_pct": -9.43,
+   "yield_anomaly_detrended": -22.823,
+   "yield_t_ha": 0.8974
+  },
+  {
+   "state": "Maharashtra",
+   "year": 2008,
+   "monsoon_departure_pct": -2.98,
+   "yield_anomaly_detrended": -0.1872,
+   "yield_t_ha": 1.4849
+  },
+  {
+   "state": "Maharashtra",
+   "year": 2013,
+   "monsoon_departure_pct": 22.34,
+   "yield_anomaly_detrended": -12.3644,
+   "yield_t_ha": 1.4394
+  },
+  {
+   "state": "Meghalaya",
+   "year": 1997,
+   "monsoon_departure_pct": 3.42,
+   "yield_anomaly_detrended": -2.5053,
+   "yield_t_ha": 1.6081
+  },
+  {
+   "state": "Meghalaya",
+   "year": 2008,
+   "monsoon_departure_pct": -1.24,
+   "yield_anomaly_detrended": -1.2726,
+   "yield_t_ha": 1.7764
+  },
+  {
+   "state": "Meghalaya",
+   "year": 2013,
+   "monsoon_departure_pct": -31.21,
+   "yield_anomaly_detrended": 0.2226,
+   "yield_t_ha": 1.8697
+  },
+  {
+   "state": "Nagaland",
+   "year": 2005,
+   "monsoon_departure_pct": -24.79,
+   "yield_anomaly_detrended": -12.9955,
+   "yield_t_ha": 1.6
+  },
+  {
+   "state": "Nagaland",
+   "year": 2010,
+   "monsoon_departure_pct": -2.33,
+   "yield_anomaly_detrended": 5.9979,
+   "yield_t_ha": 1.7115
+  },
+  {
+   "state": "Punjab",
+   "year": 2002,
+   "monsoon_departure_pct": -51.16,
+   "yield_anomaly_detrended": -3.3959,
+   "yield_t_ha": 4.2
+  },
+  {
+   "state": "Punjab",
+   "year": 2006,
+   "monsoon_departure_pct": 7.9,
+   "yield_anomaly_detrended": -5.8558,
+   "yield_t_ha": 4.21
+  },
+  {
+   "state": "Punjab",
+   "year": 2011,
+   "monsoon_departure_pct": 31.99,
+   "yield_anomaly_detrended": 10.8566,
+   "yield_t_ha": 5.0969
+  },
+  {
+   "state": "Punjab",
+   "year": 2014,
+   "monsoon_departure_pct": -47.72,
+   "yield_anomaly_detrended": -9.3292,
+   "yield_t_ha": 4.2939
+  },
+  {
+   "state": "Rajasthan",
+   "year": 2000,
+   "monsoon_departure_pct": -20.05,
+   "yield_anomaly_detrended": -6.7429,
+   "yield_t_ha": 2.4017
+  },
+  {
+   "state": "Rajasthan",
+   "year": 2003,
+   "monsoon_departure_pct": 18.2,
+   "yield_anomaly_detrended": 0.5579,
+   "yield_t_ha": 2.794
+  },
+  {
+   "state": "Telangana",
+   "year": 2009,
+   "monsoon_departure_pct": -32.15,
+   "yield_anomaly_detrended": 8.6525,
+   "yield_t_ha": 1.0892
+  },
+  {
+   "state": "Tripura",
+   "year": 2009,
+   "monsoon_departure_pct": -19.61,
+   "yield_anomaly_detrended": -3.0766,
+   "yield_t_ha": 1.9835
+  },
+  {
+   "state": "Uttar Pradesh",
+   "year": 2001,
+   "monsoon_departure_pct": -6.81,
+   "yield_anomaly_detrended": 2.3411,
+   "yield_t_ha": 2.7548
+  },
+  {
+   "state": "Uttarakhand",
+   "year": 2008,
+   "monsoon_departure_pct": 0.57,
+   "yield_anomaly_detrended": -5.1144,
+   "yield_t_ha": 2.0337
+  },
+  {
+   "state": "Uttarakhand",
+   "year": 2013,
+   "monsoon_departure_pct": 27.58,
+   "yield_anomaly_detrended": 7.1002,
+   "yield_t_ha": 2.4681
+  },
+  {
+   "state": "West Bengal",
+   "year": 2005,
+   "monsoon_departure_pct": -11.68,
+   "yield_anomaly_detrended": -13.1562,
+   "yield_t_ha": 2.1092
+  },
+  {
+   "state": "West Bengal",
+   "year": 2010,
+   "monsoon_departure_pct": -22.06,
+   "yield_anomaly_detrended": 5.2316,
+   "yield_t_ha": 2.7601
+  },
+  {
+   "state": "Andhra Pradesh",
+   "year": 2000,
+   "monsoon_departure_pct": 21.7,
+   "yield_anomaly_detrended": 3.905,
+   "yield_t_ha": 0.5704
+  },
+  {
+   "state": "Andhra Pradesh",
+   "year": 2003,
+   "monsoon_departure_pct": 5.59,
+   "yield_anomaly_detrended": -49.8225,
+   "yield_t_ha": 0.2972
+  },
+  {
+   "state": "Arunachal Pradesh",
+   "year": 1998,
+   "monsoon_departure_pct": 50.48,
+   "yield_anomaly_detrended": -10.1526,
+   "yield_t_ha": 1.2008
+  },
+  {
+   "state": "Bihar",
+   "year": 1999,
+   "monsoon_departure_pct": 20.57,
+   "yield_anomaly_detrended": 13.8265,
+   "yield_t_ha": 2.2027
+  },
+  {
+   "state": "Chandigarh",
+   "year": 2005,
+   "monsoon_departure_pct": -5.44,
+   "yield_anomaly_detrended": 1.3376,
+   "yield_t_ha": 4.5833
+  },
+  {
+   "state": "Chandigarh",
+   "year": 2010,
+   "monsoon_departure_pct": 32.49,
+   "yield_anomaly_detrended": -0.3127,
+   "yield_t_ha": 4.525
+  },
+  {
+   "state": "Chhattisgarh",
+   "year": 2001,
+   "monsoon_departure_pct": 26.14,
+   "yield_anomaly_detrended": 11.8888,
+   "yield_t_ha": 1.0574
+  },
+  {
+   "state": "Gujarat",
+   "year": 2005,
+   "monsoon_departure_pct": 38.98,
+   "yield_anomaly_detrended": 4.0304,
+   "yield_t_ha": 2.7005
+  },
+  {
+   "state": "Gujarat",
+   "year": 2010,
+   "monsoon_departure_pct": 65.74,
+   "yield_anomaly_detrended": 11.7336,
+   "yield_t_ha": 3.1559
+  },
+  {
+   "state": "Haryana",
+   "year": 1999,
+   "monsoon_departure_pct": -37.06,
+   "yield_anomaly_detrended": 7.1098,
+   "yield_t_ha": 4.1657
+  },
+  {
+   "state": "Himachal Pradesh",
+   "year": 2001,
+   "monsoon_departure_pct": -12.15,
+   "yield_anomaly_detrended": 27.7369,
+   "yield_t_ha": 1.7382
+  },
+  {
+   "state": "Jammu and Kashmir",
+   "year": 2005,
+   "monsoon_departure_pct": 18.32,
+   "yield_anomaly_detrended": -80.8256,
+   "yield_t_ha": 0.1369
+  },
+  {
+   "state": "Karnataka",
+   "year": 2007,
+   "monsoon_departure_pct": 24.22,
+   "yield_anomaly_detrended": 12.7387,
+   "yield_t_ha": 1.0174
+  },
+  {
+   "state": "Madhya Pradesh",
+   "year": 2012,
+   "monsoon_departure_pct": 8.06,
+   "yield_anomaly_detrended": 32.2981,
+   "yield_t_ha": 2.9478
+  },
+  {
+   "state": "Odisha",
+   "year": 1997,
+   "monsoon_departure_pct": 7.44,
+   "yield_anomaly_detrended": -3.0414,
+   "yield_t_ha": 1.2321
+  },
+  {
+   "state": "Odisha",
+   "year": 2008,
+   "monsoon_departure_pct": 23.15,
+   "yield_anomaly_detrended": -5.9147,
+   "yield_t_ha": 1.4021
+  },
+  {
+   "state": "Odisha",
+   "year": 2013,
+   "monsoon_departure_pct": -1.39,
+   "yield_anomaly_detrended": -0.7038,
+   "yield_t_ha": 1.5746
+  },
+  {
+   "state": "Punjab",
+   "year": 2004,
+   "monsoon_departure_pct": -49.98,
+   "yield_anomaly_detrended": -4.2605,
+   "yield_t_ha": 4.2211
+  },
+  {
+   "state": "Sikkim",
+   "year": 2000,
+   "monsoon_departure_pct": 3.23,
+   "yield_anomaly_detrended": 8.6771,
+   "yield_t_ha": 1.4003
+  },
+  {
+   "state": "Sikkim",
+   "year": 2003,
+   "monsoon_departure_pct": -10.58,
+   "yield_anomaly_detrended": 2.3219,
+   "yield_t_ha": 1.2764
+  },
+  {
+   "state": "Uttar Pradesh",
+   "year": 1999,
+   "monsoon_departure_pct": 0.8,
+   "yield_anomaly_detrended": 5.742,
+   "yield_t_ha": 2.8078
+  },
+  {
+   "state": "Arunachal Pradesh",
+   "year": 1999,
+   "monsoon_departure_pct": -15.57,
+   "yield_anomaly_detrended": -5.0036,
+   "yield_t_ha": 1.3011
+  },
+  {
+   "state": "Assam",
+   "year": 2000,
+   "monsoon_departure_pct": -2.26,
+   "yield_anomaly_detrended": 5.6957,
+   "yield_t_ha": 1.219
+  },
+  {
+   "state": "Assam",
+   "year": 2003,
+   "monsoon_departure_pct": -7.73,
+   "yield_anomaly_detrended": -9.8635,
+   "yield_t_ha": 1.0462
+  },
+  {
+   "state": "Bihar",
+   "year": 1998,
+   "monsoon_departure_pct": 13.91,
+   "yield_anomaly_detrended": 10.0475,
+   "yield_t_ha": 2.0909
+  },
+  {
+   "state": "Chhattisgarh",
+   "year": 2012,
+   "monsoon_departure_pct": 9.43,
+   "yield_anomaly_detrended": 11.0242,
+   "yield_t_ha": 1.401
+  },
+  {
+   "state": "Dadra and Nagar Haveli",
+   "year": 2004,
+   "monsoon_departure_pct": 10.72,
+   "yield_anomaly_detrended": 2.2137,
+   "yield_t_ha": 1.96
+  },
+  {
+   "state": "Haryana",
+   "year": 1998,
+   "monsoon_departure_pct": 18.14,
+   "yield_anomaly_detrended": 2.5036,
+   "yield_t_ha": 3.9178
+  },
+  {
+   "state": "Madhya Pradesh",
+   "year": 2001,
+   "monsoon_departure_pct": -9.57,
+   "yield_anomaly_detrended": -1.9899,
+   "yield_t_ha": 1.6235
+  },
+  {
+   "state": "Maharashtra",
+   "year": 2007,
+   "monsoon_departure_pct": 19.12,
+   "yield_anomaly_detrended": 37.2864,
+   "yield_t_ha": 1.9816
+  },
+  {
+   "state": "Meghalaya",
+   "year": 2007,
+   "monsoon_departure_pct": 15.83,
+   "yield_anomaly_detrended": 0.8246,
+   "yield_t_ha": 1.8006
+  },
+  {
+   "state": "Nagaland",
+   "year": 2000,
+   "monsoon_departure_pct": -10.51,
+   "yield_anomaly_detrended": -2.8643,
+   "yield_t_ha": 2.0
+  },
+  {
+   "state": "Nagaland",
+   "year": 2003,
+   "monsoon_departure_pct": -6.2,
+   "yield_anomaly_detrended": 1.8747,
+   "yield_t_ha": 1.95
+  },
+  {
+   "state": "Rajasthan",
+   "year": 2005,
+   "monsoon_departure_pct": -10.59,
+   "yield_anomaly_detrended": -5.1571,
+   "yield_t_ha": 2.7616
+  },
+  {
+   "state": "Rajasthan",
+   "year": 2010,
+   "monsoon_departure_pct": 40.41,
+   "yield_anomaly_detrended": 7.6637,
+   "yield_t_ha": 3.4334
+  },
+  {
+   "state": "Telangana",
+   "year": 2004,
+   "monsoon_departure_pct": -36.76,
+   "yield_anomaly_detrended": -38.4071,
+   "yield_t_ha": 0.5282
+  },
+  {
+   "state": "Tripura",
+   "year": 2004,
+   "monsoon_departure_pct": 8.28,
+   "yield_anomaly_detrended": 3.7885,
+   "yield_t_ha": 2.0572
+  },
+  {
+   "state": "Uttar Pradesh",
+   "year": 1998,
+   "monsoon_departure_pct": -11.14,
+   "yield_anomaly_detrended": -2.7641,
+   "yield_t_ha": 2.5507
+  },
+  {
+   "state": "Uttarakhand",
+   "year": 2007,
+   "monsoon_departure_pct": 38.56,
+   "yield_anomaly_detrended": 1.8241,
+   "yield_t_ha": 2.1405
+  },
+  {
+   "state": "West Bengal",
+   "year": 2000,
+   "monsoon_departure_pct": 0.45,
+   "yield_anomaly_detrended": 10.9665,
+   "yield_t_ha": 2.4827
+  },
+  {
+   "state": "West Bengal",
+   "year": 2003,
+   "monsoon_departure_pct": -16.01,
+   "yield_anomaly_detrended": -1.1523,
+   "yield_t_ha": 2.3153
+  },
+  {
+   "state": "Andhra Pradesh",
+   "year": 1999,
+   "monsoon_departure_pct": -25.97,
+   "yield_anomaly_detrended": 23.0603,
+   "yield_t_ha": 0.6698
+  },
+  {
+   "state": "Assam",
+   "year": 1998,
+   "monsoon_departure_pct": 14.21,
+   "yield_anomaly_detrended": -11.0407,
+   "yield_t_ha": 1.0102
+  },
+  {
+   "state": "Bihar",
+   "year": 2000,
+   "monsoon_departure_pct": 5.89,
+   "yield_anomaly_detrended": 9.5068,
+   "yield_t_ha": 2.1467
+  },
+  {
+   "state": "Bihar",
+   "year": 2003,
+   "monsoon_departure_pct": 9.37,
+   "yield_anomaly_detrended": -13.2246,
+   "yield_t_ha": 1.7762
+  },
+  {
+   "state": "Gujarat",
+   "year": 2012,
+   "monsoon_departure_pct": -27.16,
+   "yield_anomaly_detrended": -3.3388,
+   "yield_t_ha": 2.8764
+  },
+  {
+   "state": "Haryana",
+   "year": 2000,
+   "monsoon_departure_pct": -31.39,
+   "yield_anomaly_detrended": 4.2744,
+   "yield_t_ha": 4.1061
+  },
+  {
+   "state": "Haryana",
+   "year": 2003,
+   "monsoon_departure_pct": 16.53,
+   "yield_anomaly_detrended": -4.02,
+   "yield_t_ha": 3.9361
+  },
+  {
+   "state": "Karnataka",
+   "year": 2009,
+   "monsoon_departure_pct": 10.85,
+   "yield_anomaly_detrended": -3.0331,
+   "yield_t_ha": 0.931
+  },
+  {
+   "state": "Madhya Pradesh",
+   "year": 2010,
+   "monsoon_departure_pct": -12.1,
+   "yield_anomaly_detrended": -13.6823,
+   "yield_t_ha": 1.99
+  },
+  {
+   "state": "Madhya Pradesh",
+   "year": 2005,
+   "monsoon_departure_pct": 0.82,
+   "yield_anomaly_detrended": -15.2237,
+   "yield_t_ha": 1.6414
+  },
+  {
+   "state": "Maharashtra",
+   "year": 2002,
+   "monsoon_departure_pct": -9.38,
+   "yield_anomaly_detrended": -3.1545,
+   "yield_t_ha": 1.2949
+  },
+  {
+   "state": "Maharashtra",
+   "year": 2006,
+   "monsoon_departure_pct": 24.79,
+   "yield_anomaly_detrended": 5.9064,
+   "yield_t_ha": 1.5201
+  },
+  {
+   "state": "Maharashtra",
+   "year": 2011,
+   "monsoon_departure_pct": 4.93,
+   "yield_anomaly_detrended": 10.4201,
+   "yield_t_ha": 1.7069
+  },
+  {
+   "state": "Maharashtra",
+   "year": 2014,
+   "monsoon_departure_pct": -18.13,
+   "yield_anomaly_detrended": -29.5377,
+   "yield_t_ha": 1.2252
+  },
+  {
+   "state": "Meghalaya",
+   "year": 2002,
+   "monsoon_departure_pct": -6.76,
+   "yield_anomaly_detrended": 1.6183,
+   "yield_t_ha": 1.7483
+  },
+  {
+   "state": "Meghalaya",
+   "year": 2006,
+   "monsoon_departure_pct": -29.14,
+   "yield_anomaly_detrended": 1.72,
+   "yield_t_ha": 1.8034
+  },
+  {
+   "state": "Meghalaya",
+   "year": 2011,
+   "monsoon_departure_pct": -27.51,
+   "yield_anomaly_detrended": -2.3278,
+   "yield_t_ha": 1.7975
+  },
+  {
+   "state": "Meghalaya",
+   "year": 2014,
+   "monsoon_departure_pct": 0.03,
+   "yield_anomaly_detrended": 1.7066,
+   "yield_t_ha": 1.9095
+  },
+  {
+   "state": "Mizoram",
+   "year": 1998,
+   "monsoon_departure_pct": -9.86,
+   "yield_anomaly_detrended": null,
+   "yield_t_ha": 0.8727
+  },
+  {
+   "state": "Nagaland",
+   "year": 1998,
+   "monsoon_departure_pct": -9.86,
+   "yield_anomaly_detrended": 49.0138,
+   "yield_t_ha": 3.0
+  },
+  {
+   "state": "Odisha",
+   "year": 2004,
+   "monsoon_departure_pct": -8.17,
+   "yield_anomaly_detrended": -6.9136,
+   "yield_t_ha": 1.3104
+  },
+  {
+   "state": "Punjab",
+   "year": 1997,
+   "monsoon_departure_pct": 3.71,
+   "yield_anomaly_detrended": -7.8898,
+   "yield_t_ha": 3.853
+  },
+  {
+   "state": "Punjab",
+   "year": 2008,
+   "monsoon_departure_pct": 34.53,
+   "yield_anomaly_detrended": 0.2516,
+   "yield_t_ha": 4.5392
+  },
+  {
+   "state": "Punjab",
+   "year": 2013,
+   "monsoon_departure_pct": 2.54,
+   "yield_anomaly_detrended": 7.7069,
+   "yield_t_ha": 5.0171
+  },
+  {
+   "state": "Rajasthan",
+   "year": 2001,
+   "monsoon_departure_pct": -8.73,
+   "yield_anomaly_detrended": 5.0724,
+   "yield_t_ha": 2.793
+  },
+  {
+   "state": "Sikkim",
+   "year": 1999,
+   "monsoon_departure_pct": 19.75,
+   "yield_anomaly_detrended": 24.2706,
+   "yield_t_ha": 1.5863
+  },
+  {
+   "state": "Uttar Pradesh",
+   "year": 2000,
+   "monsoon_departure_pct": 1.7,
+   "yield_anomaly_detrended": 1.9817,
+   "yield_t_ha": 2.724
+  },
+  {
+   "state": "Uttar Pradesh",
+   "year": 2003,
+   "monsoon_departure_pct": 27.85,
+   "yield_anomaly_detrended": 2.1302,
+   "yield_t_ha": 2.7904
+  },
+  {
+   "state": "Uttarakhand",
+   "year": 2002,
+   "monsoon_departure_pct": 3.33,
+   "yield_anomaly_detrended": 0.2334,
+   "yield_t_ha": 1.9254
+  },
+  {
+   "state": "Uttarakhand",
+   "year": 2006,
+   "monsoon_departure_pct": -23.47,
+   "yield_anomaly_detrended": 2.0151,
+   "yield_t_ha": 2.108
+  },
+  {
+   "state": "Uttarakhand",
+   "year": 2011,
+   "monsoon_departure_pct": 23.45,
+   "yield_anomaly_detrended": 8.901,
+   "yield_t_ha": 2.4324
+  },
+  {
+   "state": "Uttarakhand",
+   "year": 2014,
+   "monsoon_departure_pct": -16.58,
+   "yield_anomaly_detrended": -20.9623,
+   "yield_t_ha": 1.9252
+  },
+  {
+   "state": "West Bengal",
+   "year": 1998,
+   "monsoon_departure_pct": 9.97,
+   "yield_anomaly_detrended": -0.7421,
+   "yield_t_ha": 2.1174
+  },
+  {
+   "state": "Andhra Pradesh",
+   "year": 2004,
+   "monsoon_departure_pct": -16.23,
+   "yield_anomaly_detrended": -65.0829,
+   "yield_t_ha": 0.2239
+  },
+  {
+   "state": "Bihar",
+   "year": 1997,
+   "monsoon_departure_pct": 16.05,
+   "yield_anomaly_detrended": 5.8757,
+   "yield_t_ha": 1.971
+  },
+  {
+   "state": "Bihar",
+   "year": 2008,
+   "monsoon_departure_pct": 9.52,
+   "yield_anomaly_detrended": -8.3506,
+   "yield_t_ha": 2.0446
+  },
+  {
+   "state": "Bihar",
+   "year": 2013,
+   "monsoon_departure_pct": -27.01,
+   "yield_anomaly_detrended": 22.679,
+   "yield_t_ha": 2.8549
+  },
+  {
+   "state": "Chandigarh",
+   "year": 2009,
+   "monsoon_departure_pct": -23.65,
+   "yield_anomaly_detrended": -0.7975,
+   "yield_t_ha": 4.5
+  },
+  {
+   "state": "Gujarat",
+   "year": 2009,
+   "monsoon_departure_pct": -4.94,
+   "yield_anomaly_detrended": -5.0181,
+   "yield_t_ha": 2.678
+  },
+  {
+   "state": "Haryana",
+   "year": 1997,
+   "monsoon_departure_pct": 0.89,
+   "yield_anomaly_detrended": -2.3495,
+   "yield_t_ha": 3.6597
+  },
+  {
+   "state": "Haryana",
+   "year": 2008,
+   "monsoon_departure_pct": 33.75,
+   "yield_anomaly_detrended": 5.4493,
+   "yield_t_ha": 4.6152
+  },
+  {
+   "state": "Karnataka",
+   "year": 2012,
+   "monsoon_departure_pct": -21.03,
+   "yield_anomaly_detrended": -27.5408,
+   "yield_t_ha": 0.794
+  },
+  {
+   "state": "Madhya Pradesh",
+   "year": 2007,
+   "monsoon_departure_pct": -27.27,
+   "yield_anomaly_detrended": -22.1039,
+   "yield_t_ha": 1.6456
+  },
+  {
+   "state": "Maharashtra",
+   "year": 2001,
+   "monsoon_departure_pct": -14.24,
+   "yield_anomaly_detrended": 5.3433,
+   "yield_t_ha": 1.3884
+  },
+  {
+   "state": "Meghalaya",
+   "year": 2001,
+   "monsoon_departure_pct": -17.11,
+   "yield_anomaly_detrended": 2.3379,
+   "yield_t_ha": 1.7479
+  },
+  {
+   "state": "Odisha",
+   "year": 1999,
+   "monsoon_departure_pct": -4.06,
+   "yield_anomaly_detrended": 1.7304,
+   "yield_t_ha": 1.3403
+  },
+  {
+   "state": "Punjab",
+   "year": 2000,
+   "monsoon_departure_pct": -30.13,
+   "yield_anomaly_detrended": 6.1627,
+   "yield_t_ha": 4.5631
+  },
+  {
+   "state": "Punjab",
+   "year": 2003,
+   "monsoon_departure_pct": -30.68,
+   "yield_anomaly_detrended": -3.9083,
+   "yield_t_ha": 4.207
+  },
+  {
+   "state": "Rajasthan",
+   "year": 2002,
+   "monsoon_departure_pct": -64.72,
+   "yield_anomaly_detrended": -0.2263,
+   "yield_t_ha": 2.709
+  },
+  {
+   "state": "Rajasthan",
+   "year": 2006,
+   "monsoon_departure_pct": 25.74,
+   "yield_anomaly_detrended": 2.0158,
+   "yield_t_ha": 3.0239
+  },
+  {
+   "state": "Sikkim",
+   "year": 2004,
+   "monsoon_departure_pct": -6.57,
+   "yield_anomaly_detrended": 19.025,
+   "yield_t_ha": 1.4373
+  },
+  {
+   "state": "Uttar Pradesh",
+   "year": 1997,
+   "monsoon_departure_pct": -47.85,
+   "yield_anomaly_detrended": -2.9427,
+   "yield_t_ha": 2.525
+  },
+  {
+   "state": "Uttar Pradesh",
+   "year": 2008,
+   "monsoon_departure_pct": 8.09,
+   "yield_anomaly_detrended": 5.9999,
+   "yield_t_ha": 3.0016
+  },
+  {
+   "state": "Uttar Pradesh",
+   "year": 2013,
+   "monsoon_departure_pct": 5.08,
+   "yield_anomaly_detrended": 9.4361,
+   "yield_t_ha": 3.2007
+  },
+  {
+   "state": "Uttarakhand",
+   "year": 2001,
+   "monsoon_departure_pct": 14.32,
+   "yield_anomaly_detrended": 1.7052,
+   "yield_t_ha": 1.9194
+  },
+  {
+   "state": "Andhra Pradesh",
+   "year": 2012,
+   "monsoon_departure_pct": 4.24,
+   "yield_anomaly_detrended": 57.4112,
+   "yield_t_ha": 1.2756
+  },
+  {
+   "state": "Assam",
+   "year": 2001,
+   "monsoon_departure_pct": -17.11,
+   "yield_anomaly_detrended": 2.1265,
+   "yield_t_ha": 1.1807
+  },
+  {
+   "state": "Bihar",
+   "year": 2005,
+   "monsoon_departure_pct": -19.48,
+   "yield_anomaly_detrended": -34.1677,
+   "yield_t_ha": 1.4093
+  },
+  {
+   "state": "Bihar",
+   "year": 2010,
+   "monsoon_departure_pct": -45.81,
+   "yield_anomaly_detrended": 6.8018,
+   "yield_t_ha": 2.4255
+  },
+  {
+   "state": "Chandigarh",
+   "year": 1999,
+   "monsoon_departure_pct": -37.06,
+   "yield_anomaly_detrended": -0.0895,
+   "yield_t_ha": 4.5
+  },
+  {
+   "state": "Gujarat",
+   "year": 1999,
+   "monsoon_departure_pct": -57.5,
+   "yield_anomaly_detrended": -6.7218,
+   "yield_t_ha": 2.1157
+  },
+  {
+   "state": "Haryana",
+   "year": 2005,
+   "monsoon_departure_pct": -5.44,
+   "yield_anomaly_detrended": -12.7082,
+   "yield_t_ha": 3.6922
+  },
+  {
+   "state": "Haryana",
+   "year": 2010,
+   "monsoon_departure_pct": 32.49,
+   "yield_anomaly_detrended": 2.8722,
+   "yield_t_ha": 4.6239
+  },
+  {
+   "state": "Karnataka",
+   "year": 2004,
+   "monsoon_departure_pct": -11.42,
+   "yield_anomaly_detrended": 2.614,
+   "yield_t_ha": 0.8525
+  },
+  {
+   "state": "Madhya Pradesh",
+   "year": 2003,
+   "monsoon_departure_pct": 19.44,
+   "yield_anomaly_detrended": 0.8852,
+   "yield_t_ha": 1.8037
+  },
+  {
+   "state": "Madhya Pradesh",
+   "year": 2000,
+   "monsoon_departure_pct": -23.91,
+   "yield_anomaly_detrended": -6.7378,
+   "yield_t_ha": 1.4737
+  },
+  {
+   "state": "Nagaland",
+   "year": 2001,
+   "monsoon_departure_pct": -12.18,
+   "yield_anomaly_detrended": 2.9855,
+   "yield_t_ha": 2.0583
+  },
+  {
+   "state": "Odisha",
+   "year": 2009,
+   "monsoon_departure_pct": -0.76,
+   "yield_anomaly_detrended": -4.1098,
+   "yield_t_ha": 1.4478
+  },
+  {
+   "state": "Punjab",
+   "year": 2007,
+   "monsoon_departure_pct": -4.11,
+   "yield_anomaly_detrended": 0.1909,
+   "yield_t_ha": 4.5069
+  },
+  {
+   "state": "Rajasthan",
+   "year": 1998,
+   "monsoon_departure_pct": -23.79,
+   "yield_anomaly_detrended": 0.8767,
+   "yield_t_ha": 2.487
+  },
+  {
+   "state": "Sikkim",
+   "year": 2012,
+   "monsoon_departure_pct": -2.98,
+   "yield_anomaly_detrended": -2.5111,
+   "yield_t_ha": 1.0577
+  },
+  {
+   "state": "Uttar Pradesh",
+   "year": 2005,
+   "monsoon_departure_pct": -12.06,
+   "yield_anomaly_detrended": -7.2067,
+   "yield_t_ha": 2.5724
+  },
+  {
+   "state": "Uttar Pradesh",
+   "year": 2010,
+   "monsoon_departure_pct": -7.52,
+   "yield_anomaly_detrended": 8.5252,
+   "yield_t_ha": 3.1132
+  },
+  {
+   "state": "West Bengal",
+   "year": 2001,
+   "monsoon_departure_pct": -12.28,
+   "yield_anomaly_detrended": -1.8462,
+   "yield_t_ha": 2.2155
+  },
+  {
+   "state": "Andhra Pradesh",
+   "year": 2005,
+   "monsoon_departure_pct": 6.21,
+   "yield_anomaly_detrended": -14.9472,
+   "yield_t_ha": 0.5886
+  },
+  {
+   "state": "Andhra Pradesh",
+   "year": 2010,
+   "monsoon_departure_pct": 40.68,
+   "yield_anomaly_detrended": 84.8581,
+   "yield_t_ha": 1.4016
+  },
+  {
+   "state": "Arunachal Pradesh",
+   "year": 2001,
+   "monsoon_departure_pct": -36.2,
+   "yield_anomaly_detrended": -1.17,
+   "yield_t_ha": 1.4037
+  },
+  {
+   "state": "Bihar",
+   "year": 2012,
+   "monsoon_departure_pct": -6.57,
+   "yield_anomaly_detrended": 21.4851,
+   "yield_t_ha": 2.7967
+  },
+  {
+   "state": "Chandigarh",
+   "year": 2000,
+   "monsoon_departure_pct": -31.39,
+   "yield_anomaly_detrended": -0.1603,
+   "yield_t_ha": 4.5
+  },
+  {
+   "state": "Chandigarh",
+   "year": 2003,
+   "monsoon_departure_pct": 16.53,
+   "yield_anomaly_detrended": 2.1914,
+   "yield_t_ha": 4.6154
+  },
+  {
+   "state": "Dadra and Nagar Haveli",
+   "year": 2002,
+   "monsoon_departure_pct": -28.52,
+   "yield_anomaly_detrended": 3.0679,
+   "yield_t_ha": 1.96
+  },
+  {
+   "state": "Dadra and Nagar Haveli",
+   "year": 2006,
+   "monsoon_departure_pct": 65.63,
+   "yield_anomaly_detrended": 6.8001,
+   "yield_t_ha": 2.0667
+  },
+  {
+   "state": "Dadra and Nagar Haveli",
+   "year": 2011,
+   "monsoon_departure_pct": 0.6,
+   "yield_anomaly_detrended": 1.264,
+   "yield_t_ha": 2.0
+  },
+  {
+   "state": "Dadra and Nagar Haveli",
+   "year": 2014,
+   "monsoon_departure_pct": -21.67,
+   "yield_anomaly_detrended": 4.0191,
+   "yield_t_ha": 2.0791
+  },
+  {
+   "state": "Gujarat",
+   "year": 2000,
+   "monsoon_departure_pct": -42.29,
+   "yield_anomaly_detrended": -2.7575,
+   "yield_t_ha": 2.2684
+  },
+  {
+   "state": "Gujarat",
+   "year": 2003,
+   "monsoon_departure_pct": 35.27,
+   "yield_anomaly_detrended": 7.3595,
+   "yield_t_ha": 2.6814
+  },
+  {
+   "state": "Haryana",
+   "year": 2012,
+   "monsoon_departure_pct": -20.45,
+   "yield_anomaly_detrended": -4.066,
+   "yield_t_ha": 4.4523
+  },
+  {
+   "state": "Himachal Pradesh",
+   "year": 1998,
+   "monsoon_departure_pct": 20.56,
+   "yield_anomaly_detrended": -3.2261,
+   "yield_t_ha": 1.2674
+  },
+  {
+   "state": "Jammu and Kashmir",
+   "year": 2000,
+   "monsoon_departure_pct": -5.67,
+   "yield_anomaly_detrended": -42.6919,
+   "yield_t_ha": 0.6438
+  },
+  {
+   "state": "Jammu and Kashmir",
+   "year": 2003,
+   "monsoon_departure_pct": -5.16,
+   "yield_anomaly_detrended": 24.4157,
+   "yield_t_ha": 1.8039
+  },
+  {
+   "state": "Karnataka",
+   "year": 2008,
+   "monsoon_departure_pct": -6.04,
+   "yield_anomaly_detrended": 2.9333,
+   "yield_t_ha": 0.9575
+  },
+  {
+   "state": "Karnataka",
+   "year": 2013,
+   "monsoon_departure_pct": 12.03,
+   "yield_anomaly_detrended": -6.3171,
+   "yield_t_ha": 1.0046
+  },
+  {
+   "state": "Karnataka",
+   "year": 1997,
+   "monsoon_departure_pct": 28.82,
+   "yield_anomaly_detrended": -20.4295,
+   "yield_t_ha": 0.4727
+  },
+  {
+   "state": "Madhya Pradesh",
+   "year": 1999,
+   "monsoon_departure_pct": 19.44,
+   "yield_anomaly_detrended": 18.4059,
+   "yield_t_ha": 1.8632
+  },
+  {
+   "state": "Odisha",
+   "year": 2007,
+   "monsoon_departure_pct": 26.26,
+   "yield_anomaly_detrended": 7.0449,
+   "yield_t_ha": 1.5722
+  },
+  {
+   "state": "Odisha",
+   "year": 2015,
+   "monsoon_departure_pct": -8.56,
+   "yield_anomaly_detrended": -18.6806,
+   "yield_t_ha": 1.3505
+  },
+  {
+   "state": "Punjab",
+   "year": 2009,
+   "monsoon_departure_pct": -35.85,
+   "yield_anomaly_detrended": -5.6764,
+   "yield_t_ha": 4.3069
+  },
+  {
+   "state": "Sikkim",
+   "year": 2005,
+   "monsoon_departure_pct": -8.22,
+   "yield_anomaly_detrended": 36.9709,
+   "yield_t_ha": 1.6115
+  },
+  {
+   "state": "Sikkim",
+   "year": 2010,
+   "monsoon_departure_pct": -9.36,
+   "yield_anomaly_detrended": -9.2258,
+   "yield_t_ha": 1.0226
+  },
+  {
+   "state": "Telangana",
+   "year": 2002,
+   "monsoon_departure_pct": -24.35,
+   "yield_anomaly_detrended": 77.2904,
+   "yield_t_ha": 1.4114
+  },
+  {
+   "state": "Telangana",
+   "year": 2006,
+   "monsoon_departure_pct": 7.17,
+   "yield_anomaly_detrended": 3.0204,
+   "yield_t_ha": 0.9387
+  },
+  {
+   "state": "Telangana",
+   "year": 2011,
+   "monsoon_departure_pct": -14.83,
+   "yield_anomaly_detrended": 29.2586,
+   "yield_t_ha": 1.3283
+  },
+  {
+   "state": "Telangana",
+   "year": 2014,
+   "monsoon_departure_pct": -30.4,
+   "yield_anomaly_detrended": -0.3093,
+   "yield_t_ha": 1.1889
+  },
+  {
+   "state": "Tripura",
+   "year": 2002,
+   "monsoon_departure_pct": -7.88,
+   "yield_anomaly_detrended": 1.5723,
+   "yield_t_ha": 1.988
+  },
+  {
+   "state": "Tripura",
+   "year": 2006,
+   "monsoon_departure_pct": -17.41,
+   "yield_anomaly_detrended": -5.2785,
+   "yield_t_ha": 1.9021
+  },
+  {
+   "state": "Tripura",
+   "year": 2011,
+   "monsoon_departure_pct": -13.44,
+   "yield_anomaly_detrended": -5.7133,
+   "yield_t_ha": 1.9562
+  },
+  {
+   "state": "Tripura",
+   "year": 2014,
+   "monsoon_departure_pct": -18.47,
+   "yield_anomaly_detrended": 7.2632,
+   "yield_t_ha": 2.2519
+  },
+  {
+   "state": "Uttar Pradesh",
+   "year": 2012,
+   "monsoon_departure_pct": -40.07,
+   "yield_anomaly_detrended": 10.8396,
+   "yield_t_ha": 3.219
+  }
+ ],
+ "multiple_testing": {
+  "tests": 25,
+  "significant": 4,
+  "expected_false_positives": 1.2
+ },
+ "model_ablation": {
+  "rmse_improvement_log": -0.007876662221905861,
+  "importance_share": 0.0317,
+  "conclusion": "Rainfall features give little or no improvement on held-out years - yield is driven mostly by crop, location and season"
+ },
+ "notes": [
+  "Association, not causation: irrigation, prices, seeds and policy also change yields",
+  "Yield anomalies are detrended per state to remove long-run technology gains",
+  "With 25 state-level tests at p<0.05, about 1.2 'significant' results are expected by chance alone",
+  "State rainfall is the mean of IMD sub-divisions; irrigated states may show little rainfall sensitivity"
+ ]
+}

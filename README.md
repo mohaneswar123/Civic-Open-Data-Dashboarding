@@ -41,7 +41,7 @@ Set `CIVIC_JWT_SECRET` to a long random value for anything beyond a local demo.
 .venv\Scripts\python -m pytest tests -q
 ```
 
-The 40 tests cover the following:
+The 52 tests cover the following:
 - Quality rules and quarantine on deliberately messy fixtures (NT-1).
 - Idempotent replay.
 - Degraded mode and recovery after a schema break.
