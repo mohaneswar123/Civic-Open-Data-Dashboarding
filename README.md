@@ -90,3 +90,8 @@ run_all.py         one-command rebuild
 | Weather | Beyond 7 days (to 2030) | Climate outlook: typical value for that city and date, plus the observed warming trend (clearly labelled) |
 | Suicide counts | To 2030 | 1 year: validated one-step model. 2+ years: method chosen by rolling-origin back-test; 80% band widens each year |
 | Crop yield | To 2030 | Model refit on 1997–2015. Trend extrapolation was tested and **not adopted** because it did not improve held-out accuracy; the interval widens per year ahead |
+---
+
+## Contributors
+
+- Tanmai Katari
